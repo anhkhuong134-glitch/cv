@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Vòng kiểm tra code do AI đề xuất</title><desc id="desc">Bốn bước: lưu bản đang chạy, sửa một yêu cầu, chạy bảng kiểm, giữ bản mới nếu đạt hoặc quay lại bản cũ.</desc>
+<rect width="1200" height="630" fill="#f2ece2"/><g font-family="Arial, sans-serif" fill="#302e28"><text x="64" y="78" font-size="18" letter-spacing="3" fill="#87513c">THAY ĐỔI NHỎ / KIỂM TRA LẠI</text><text x="64" y="141" font-size="40" font-weight="bold">Đừng sửa chồng lên một bản đang lỗi.</text>
+<g stroke="#c9baaa" fill="#fffdf8"><rect x="64" y="211" width="230" height="190" rx="12"/><rect x="345" y="211" width="230" height="190" rx="12"/><rect x="626" y="211" width="230" height="190" rx="12"/><rect x="907" y="211" width="230" height="190" rx="12"/></g>
+<g fill="#87513c" font-size="44"><text x="88" y="269">01</text><text x="369" y="269">02</text><text x="650" y="269">03</text><text x="931" y="269">04</text></g>
+<g font-size="23" font-weight="bold"><text x="88" y="319">Lưu bản chạy</text><text x="369" y="319">Sửa một việc</text><text x="650" y="319">Chạy test</text><text x="931" y="319">Đọc kết quả</text></g>
+<g font-size="18" fill="#726a60"><text x="88" y="360">Có điểm quay lại</text><text x="369" y="360">Nêu đúng lỗi</text><text x="650" y="360">Cũ + mới</text><text x="931" y="360">Đạt mới giữ</text></g>
+<g fill="none" stroke="#87513c" stroke-width="3"><path d="M304 304H334m-10-9 10 9-10 9M585 304H615m-10-9 10 9-10 9M866 304H896m-10-9 10 9-10 9"/><path d="M1022 420V490H179V420m-10 12 10-12 10 12"/></g><text x="412" y="540" font-size="22" fill="#87513c">Lỗi mới xuất hiện? Quay về bản trước và tách yêu cầu.</text></g></svg>

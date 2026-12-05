@@ -3,74 +3,115 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vibe coding cho người mới: bắt đầu bằng một công cụ nhỏ</title>
-  <meta name="description" content="Làm quen vibe coding qua brief công cụ đếm ký tự caption: chia yêu cầu, đọc code AI, kiểm tra lỗi và xác định lúc cần học thêm kiến thức lập trình.">
+  <title>Vibe coding cho người mới: bắt đầu bằng một công cụ nhỏ | Khương Tuấn Anh</title>
+  <meta name="description" content="Bắt đầu vibe coding bằng công cụ đếm ký tự caption: cách viết yêu cầu, chia từng lần sửa, đọc code AI và kiểm thử trước khi sử dụng.">
   <meta name="robots" content="noindex,follow">
   <link rel="canonical" href="https://cv-two-pi-94.vercel.app/seo/vibe-coding-cho-nguoi-moi/">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/common.css"><link rel="stylesheet" href="/assets/portfolio/practice.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Vibe coding cho người mới: bắt đầu bằng một công cụ nhỏ">
+  <meta property="og:description" content="Từ một brief đếm ký tự caption đến bảng kiểm: học cách giao việc và kiểm tra code do AI đề xuất.">
+  <meta property="og:image" content="https://cv-two-pi-94.vercel.app/assets/portfolio/articles/vibe-coding-brief.svg">
+  <link rel="stylesheet" href="/common.css">
+  <link rel="stylesheet" href="/assets/portfolio/portfolio-pages.css">
+  <link rel="stylesheet" href="/assets/portfolio/article-refinements.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
 </head>
-<body class="practice-page">
-  <a class="practice-skip" href="#noi-dung">Đến nội dung bài</a>
-  <header class="practice-nav"><a href="/">Khương Tuấn Anh / Portfolio</a><nav class="practice-nav-links" aria-label="Điều hướng"><a href="/seo/">Bài SEO</a><a href="/content/">Social</a><a href="/du-an/">Dự án</a><button class="theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">◐</button></nav></header>
-  <main class="practice-main" id="noi-dung">
-    <header class="practice-hero">
-      <span class="draft-label">Bài thực hành có AI hỗ trợ · Chờ chủ hồ sơ duyệt</span>
-      <h1>Vibe coding cho người mới: bắt đầu bằng một công cụ nhỏ</h1>
-      <p>Vibe coding thường được dùng để chỉ cách tạo phần mềm bằng việc mô tả ý muốn cho AI, chạy thử rồi tiếp tục yêu cầu chỉnh sửa. Với người mới, một công cụ đếm ký tự caption là bài tập đủ nhỏ để nhìn được cả yêu cầu lẫn lỗi.</p>
-      <p class="practice-meta">Bản nháp cho portfolio Khương Tuấn Anh · Soạn ngày 05/12/2026 · Ví dụ minh họa, chưa phải dự án phần mềm đã triển khai</p>
-    </header>
-    <div class="practice-layout">
-      <nav class="practice-toc" aria-label="Mục lục"><strong>Trong bài này</strong><ol><li><a href="#bat-dau">Nên bắt đầu từ đâu?</a></li><li><a href="#brief">Viết brief cho AI</a></li><li><a href="#chia-nho">Chia nhỏ lần sửa</a></li><li><a href="#kiem-tra">Kiểm tra công cụ</a></li><li><a href="#gioi-han">Khi nào nên dừng?</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li><li><a href="#nguon">Nguồn và brief biên tập</a></li></ol></nav>
-      <article class="practice-body">
-        <h2 id="bat-dau">Vibe coding cho người mới nên bắt đầu từ đâu?</h2>
-        <p>Hãy chọn một việc bạn hiểu rõ đầu vào và đầu ra, chẳng hạn nhập caption để xem độ dài. Viết yêu cầu ngắn, nhờ AI giải thích mã rồi kiểm tra từng thay đổi. Tránh bắt đầu bằng ứng dụng có đăng nhập, thanh toán hoặc dữ liệu khách hàng.</p>
-        <p>Người học marketing thường có sẵn những việc nhỏ để thử: chia danh sách tiêu đề thành từng dòng, đếm ký tự bản mô tả hoặc xem trước nội dung một bài đăng. Bạn biết mình cần kết quả gì, nên dễ nhận ra khi phần mềm làm sai hơn so với một sản phẩm xa lạ.</p>
-        <p>Bài tập ở đây là một trang chạy trên trình duyệt, gồm ô nhập caption, số ký tự và nút xóa. Không cần mua tên miền, không gọi API trả phí, không gửi nội dung lên máy chủ. Công cụ cũng không tự chấm điểm SEO hay dự đoán bài nào sẽ được nhiều tương tác.</p>
-        <h2 id="brief">Bước 1: viết brief có thể kiểm tra được</h2>
-        <p>Yêu cầu “làm cho tôi một công cụ content xịn” để lại quá nhiều khoảng trống. AI có thể thêm dashboard, tài khoản, biểu đồ và những nút trông có vẻ hữu ích nhưng chưa hoạt động. Một brief nhỏ nên ghi rõ cả phần chưa làm.</p>
-        <pre><code>Tạo một trang HTML/CSS/JavaScript để luyện tập, không dùng thư viện ngoài.
-Người dùng dán caption tiếng Việt vào textarea có nhãn rõ ràng.
-Hiển thị tổng độ dài theo quy tắc đã ghi trên giao diện.
-Có nút xóa; sau khi xóa, đưa con trỏ lại ô nhập.
-Không lưu nội dung; không gửi yêu cầu mạng; không có đăng nhập.
-Giao diện dùng được ở chiều rộng 360px và bằng bàn phím.
-Trước khi viết code, giải thích cách tính khi gặp emoji,
-dấu tiếng Việt, khoảng trắng và xuống dòng.
-Sau khi viết, hướng dẫn mở file và liệt kê ca kiểm tra.</code></pre>
-        <p>Đoạn này là prompt minh họa, chưa phải mã nguồn đã chạy. Nếu dùng để thực hành, hãy đọc câu trả lời của AI trước khi chép mã vào máy. Khi AI tự thêm một dịch vụ hoặc yêu cầu khóa API, đối chiếu lại với brief: bài tập này không cần hai thứ đó.</p>
-        <h2 id="chia-nho">Bước 2: chỉ sửa một hành vi trong mỗi lượt</h2>
-        <p>Lần đầu, ưu tiên nhập được chữ và cập nhật con số. Khi phần đó đúng, mới thêm nút xóa. Tiếp theo kiểm tra bố cục trên màn hình hẹp. Cách làm này giúp bạn biết yêu cầu nào vừa gây ra lỗi, thay vì phải tìm trong một bản sửa thay đổi mọi thứ.</p>
-        <p>Trước mỗi lần sửa, lưu một bản đang hoạt động trong thư mục riêng hoặc tạo commit nếu đã biết Git. Tên “caption-counter-01” có ý nghĩa hơn “final-final-2” khi bạn cần quay lại đối chiếu.</p>
-        <blockquote><p>“Nút xóa đã làm trống ô nhập nhưng số đếm vẫn giữ nguyên. Tôi mong sau khi bấm, ô trống, số bằng 0 và con trỏ quay về ô nhập. Chỉ sửa hành vi này; giải thích phần mã đã đổi.”</p></blockquote>
-        <p>Một báo lỗi như vậy có thao tác, kết quả thực tế và kết quả mong đợi. “Nó bị lỗi, sửa đi” không cho AI đủ dữ kiện. Nếu có thông báo trong Console của trình duyệt, chép đúng thông báo; bỏ dữ liệu riêng tư trước khi gửi.</p>
-        <h2 id="kiem-tra">Bước 3: kiểm tra cả đầu vào khó chịu</h2>
-        <p>“Chạy được” mới cho biết trang đã mở. Để biết công cụ làm đúng, bạn cần một bảng thử và quy tắc đếm rõ ràng. Độ dài trong JavaScript, số ký tự người đọc nhìn thấy và cách từng nền tảng tính giới hạn có thể khác nhau. Đừng gọi đây là bộ kiểm tra giới hạn Facebook nếu chưa đối chiếu quy định của nền tảng.</p>
-        <div class="practice-table-wrap" tabindex="0" role="region" aria-label="Các ca kiểm tra công cụ"><table><thead><tr><th>Đầu vào / thao tác</th><th>Điều cần quan sát</th></tr></thead><tbody>
-          <tr><td>Ô trống, sau đó nhập “abc”</td><td>Ban đầu là 0; nhập xong là 3 theo quy tắc đã công bố.</td></tr>
-          <tr><td>Dấu tiếng Việt và emoji</td><td>Ghi cách công cụ đếm; không mặc định mọi emoji đều là một đơn vị.</td></tr>
-          <tr><td>Hai dòng có khoảng trắng</td><td>Xác định có tính khoảng trắng và xuống dòng không; giữ cùng một quy tắc.</td></tr>
-          <tr><td>Dán nội dung, bấm xóa, nhập tiếp</td><td>Số đếm cập nhật, con trỏ đúng vị trí, nút không làm tải lại trang.</td></tr>
-          <tr><td>Dùng Tab, Shift+Tab và Enter</td><td>Nhìn rõ vị trí focus; truy cập được mọi điều khiển mà không cần chuột.</td></tr>
-          <tr><td>Thu cửa sổ xuống 360px</td><td>Không có chữ hoặc nút tràn khỏi màn hình.</td></tr>
-        </tbody></table></div>
-        <p>Theo <a href="https://docs.github.com/en/copilot/responsible-use/copilot-code-completion">tài liệu về gợi ý mã của GitHub Copilot</a>, mã sinh ra có thể sai hoặc không an toàn và cần được xem xét, kiểm thử. Nguồn này nói về Copilot; bài viết dùng nó để giải thích vì sao cần kiểm tra mã AI, không dùng làm bằng chứng rằng mọi công cụ có cùng tính năng.</p>
-        <h2 id="gioi-han">Bước 4: nhận ra lúc cần học thêm hoặc nhờ review</h2>
-        <p>Nếu không giải thích được nút bấm gọi đoạn mã nào, hãy nhờ AI chú thích luồng chạy và tự lần lại trong file. Các khái niệm cần học trước mắt là phần tử HTML, sự kiện nhập, chuỗi ký tự và cách cập nhật giao diện. Chưa cần thêm cơ sở dữ liệu để giải quyết chuyện đếm chữ.</p>
-        <p>Dừng mở rộng khi bài tập bắt đầu yêu cầu mật khẩu, quyền quản trị máy, dữ liệu người dùng hoặc giao dịch. Đó là phạm vi khác, cần kiến thức về bảo mật và kiểm tra kỹ hơn. Với portfolio đầu tiên, một công cụ nhỏ có bảng kiểm tra rõ ràng đã cho người xem nhiều thông tin hơn một màn hình lớn chưa biết có hoạt động hay không.</p>
-        <p>Khi giới thiệu bài tập, ghi rõ AI hỗ trợ phần nào, bạn đã sửa gì và những ca nào đã thử. Nếu chỉ mới có brief, hãy gọi đúng là brief. Bạn có thể tham khảo <a href="/seo/kiem-chung-noi-dung-ai/">quy trình kiểm chứng nội dung AI</a> để tách câu trả lời của công cụ khỏi bằng chứng thật.</p>
-        <h2 id="hoi-dap">Câu hỏi thường gặp về vibe coding</h2>
-        <h3>Chưa biết lập trình có bắt đầu được không?</h3><p>Có thể thử với một bài tập nhỏ. Bạn vẫn cần học cách mở file, đọc lỗi cơ bản và hiểu phần mã mình giữ lại. Bắt đầu được không đồng nghĩa với việc đã sẵn sàng nhận dự án phần mềm cho khách hàng.</p>
-        <h3>Có bắt buộc dùng AI trả phí không?</h3><p>Brief và bảng kiểm tra trong bài không phụ thuộc gói trả phí. Giới hạn sử dụng thay đổi theo từng công cụ; đừng mua thêm dịch vụ trước khi biết bài tập có thực sự cần nó.</p>
-        <h3>Nên làm công cụ content hay game trước?</h3><p>Chọn việc có quy tắc dễ kiểm tra nhất với bạn. Nếu muốn thử game, xem <a href="/seo/len-ke-hoach-mini-game-dau-tien/">cách thu gọn mini game đầu tiên</a> trước khi yêu cầu AI tạo cả một game hoàn chỉnh.</p>
-        <h2 id="nguon">Nguồn tham khảo và phạm vi bài mẫu</h2>
-        <ul><li><a href="https://docs.github.com/en/copilot/responsible-use/copilot-code-completion">GitHub Docs: GitHub Copilot inline suggestions</a> — giới hạn của mã gợi ý và yêu cầu review, kiểm thử.</li></ul>
-        <p>Bài hướng dẫn cách đặt bài tập và kiểm tra kết quả, không công bố một phần mềm đã xây dựng. Prompt, bảng kiểm tra và tình huống lỗi là ví dụ do AI hỗ trợ soạn; chưa có log thử nghiệm của chủ hồ sơ.</p>
-        <details class="practice-brief"><summary>Brief biên tập của bài</summary><dl><dt>Người đọc</dt><dd>Sinh viên marketing muốn thử lập trình bằng AI, có laptop, chưa có ngân sách công cụ.</dd><dt>Từ khóa</dt><dd>Vibe coding cho người mới. Ý định dự kiến: tìm cách bắt đầu; chưa có dữ liệu lượng tìm kiếm hay phân tích SERP.</dd><dt>Góc triển khai</dt><dd>Một công cụ đếm ký tự thay vì danh sách phần mềm AI; đưa brief và tiêu chí nghiệm thu để người đọc thực hành.</dd><dt>Quyết định SEO</dt><dd>Title và H1 nêu đúng phạm vi; mục lục theo bước; liên kết sang hai bài liên quan; chưa gắn điểm SEO hoặc cam kết thứ hạng.</dd><dt>Cần bổ sung</dt><dd>Chủ hồ sơ tự làm bài tập, lưu mã và kết quả kiểm tra, sửa lại phần mô tả theo trải nghiệm thật rồi mới duyệt.</dd></dl></details>
-      </article>
+<body class="editorial-page revised-article">
+  <a class="editorial-skip" href="#article-content">Đến nội dung bài viết</a>
+  <div class="reading-progress-bar" aria-hidden="true"></div>
+  <nav class="sample-nav" aria-label="Điều hướng chính">
+    <div class="sample-brand-wrap"><a class="sample-brand" href="/">Khương Tuấn <span>Anh</span></a><div class="sample-breadcrumbs"><span class="separator">/</span><a href="/seo/">Bài SEO mẫu</a><span class="separator">/</span><span class="current">Vibe coding</span></div></div>
+    <div class="sample-nav-right">
+      <select class="article-quick-select" aria-label="Chuyển nhanh bài viết"><option value="/seo/vibe-coding-cho-nguoi-moi/" selected>Vibe coding cho người mới</option><option value="/seo/kiem-chung-noi-dung-ai/">Kiểm chứng nội dung AI</option><option value="/seo/len-ke-hoach-mini-game-dau-tien/">Lên kế hoạch mini game</option><option value="/seo/ai-ho-tro-viet-bai-seo/">AI hỗ trợ viết bài SEO</option><option value="/seo/prototype-rpg-2d/">Prototype RPG 2D</option></select>
+      <div class="sample-nav-links"><a href="/">Profile</a><a href="/seo/" class="active">Bài SEO mẫu</a><a href="/du-an/">Dự án</a></div>
+      <button type="button" class="theme-toggle theme-toggle-btn" aria-label="Đổi giao diện sáng tối"><i class="fas fa-moon" aria-hidden="true"></i></button>
     </div>
+  </nav>
+  <main class="editorial-wrap">
+    <header>
+      <p class="page-kicker"><i class="fas fa-laptop-code" aria-hidden="true"></i> AI &amp; LẬP TRÌNH / HƯỚNG DẪN NHẬP MÔN</p>
+      <h1 class="article-title">Vibe coding cho người mới: bắt đầu bằng một công cụ nhỏ</h1>
+      <p class="article-deck">Bạn có thể mô tả một công cụ bằng vài câu và nhờ AI viết phiên bản đầu. Phần khó bắt đầu khi công cụ chạy sai. Ví dụ đếm ký tự caption dưới đây giúp bạn tập viết yêu cầu, kiểm tra kết quả và sửa từng lỗi mà không biến một bài tập nhỏ thành dự án quá sức.</p>
+      <div class="article-author-row">
+        <div class="article-author-info"><img src="/image/avatar.jpg" alt="Khương Tuấn Anh" class="author-avatar" width="46" height="46"><div class="author-meta-text"><span class="author-name">Khương Tuấn Anh</span><span class="author-role">Portfolio · Nội dung công nghệ</span></div></div>
+        <div class="article-meta-line"><span><i class="far fa-calendar" aria-hidden="true"></i> <time datetime="2026-12-05">05/12/2026</time></span><span class="sample-status">Bài hướng dẫn mẫu</span></div>
+        <div class="article-actions-wrap"><a href="#seo-blueprint" class="action-btn"><i class="fas fa-file-code" aria-hidden="true"></i> Cấu trúc SEO</a><button type="button" class="action-btn" data-copy-text="https://cv-two-pi-94.vercel.app/seo/vibe-coding-cho-nguoi-moi/" data-copy-label="Đã sao chép"><i class="fas fa-link" aria-hidden="true"></i> Chia sẻ</button></div>
+      </div>
+    </header>
+    <div class="article-tldr"><div class="article-tldr-header"><i class="fas fa-bolt" aria-hidden="true"></i> Tóm tắt nhanh</div><ul><li>Chọn công cụ có một nhiệm vụ và kết quả kiểm tra được bằng mắt.</li><li>Viết rõ đầu vào, đầu ra, cách xử lý trường hợp đặc biệt trước khi nhờ AI tạo code.</li><li>Giữ bản đang chạy, sửa từng yêu cầu, thử lại cả chức năng cũ lẫn mới.</li><li>Code chạy được chưa đồng nghĩa bạn đã hiểu code hoặc công cụ đã sẵn sàng cho người khác dùng.</li></ul></div>
+    <section class="seo-preview-panel" aria-labelledby="seo-preview-title">
+      <div class="seo-preview-panel-header"><div><p class="page-kicker">GOOGLE SERP INSPECTOR</p><h2 id="seo-preview-title">Bản mô phỏng kết quả tìm kiếm</h2></div><div class="device-toggle-buttons"><button type="button" class="device-btn active" data-device="desktop">Máy tính</button><button type="button" class="device-btn" data-device="mobile">Di động</button></div></div>
+      <div class="seo-preview-mockup-wrap"><article class="google-search-result"><div class="google-result-site"><span class="google-result-favicon" aria-hidden="true">K</span><div class="google-result-meta-wrap"><span class="google-result-site-name">Khương Tuấn Anh</span><span class="google-result-url">cv-two-pi-94.vercel.app › seo › vibe-coding-cho-nguoi-moi</span></div></div><a class="google-result-title" href="#article-content">Vibe coding cho người mới: bắt đầu bằng một công cụ nhỏ</a><p class="google-result-description">Bắt đầu vibe coding bằng công cụ đếm ký tự caption: cách viết yêu cầu, chia từng lần sửa, đọc code AI và kiểm thử trước khi sử dụng.</p></article></div>
+      <p class="sample-note">Minh họa cách trình bày title và description; không phải kết quả hoặc thứ hạng trên Google.</p>
+    </section>
+    <div class="article-brief"><div class="brief-item"><span>Từ khóa chính</span><strong>vibe coding cho người mới</strong></div><div class="brief-item"><span>Người đọc</span><strong>Người làm content muốn thử công cụ nhỏ</strong></div><div class="brief-item"><span>Ý định nội dung</span><strong>Tìm cách bắt đầu và kiểm tra code AI</strong></div><div class="brief-item"><span>Ví dụ xuyên suốt</span><strong>Công cụ đếm ký tự caption</strong></div></div>
+    <div class="article-layout">
+      <article class="article-body" id="article-content">
+        <figure class="article-figure"><img src="/assets/portfolio/articles/vibe-coding-brief.svg" width="1200" height="630" fetchpriority="high" alt="Brief công cụ đếm caption nối với giao diện minh họa và các đầu vào cần kiểm tra"><figcaption>Minh họa biên tập: chuyển một nhu cầu nhỏ thành yêu cầu có thể kiểm tra. Đây là sơ đồ, không phải ảnh chụp công cụ đã triển khai.</figcaption></figure>
+        <p><strong>Vibe coding cho người mới</strong> có thể bắt đầu từ một việc rất gần: đếm độ dài caption trước khi gửi duyệt. Bạn nhập nội dung, công cụ trả về số ký tự và có nút xóa để thử bản khác. Không cần tài khoản, cơ sở dữ liệu hay kết nối mạng cho bài tập đầu tiên này.</p>
+        <p>Bài viết dùng tình huống đó để hướng dẫn cách làm việc với AI. Các yêu cầu và bảng kiểm là mẫu thực hành; chưa phải báo cáo phát triển hay kết quả kiểm thử một sản phẩm của chủ portfolio.</p>
+        <h2 id="vibe-coding-la-gi">1. Vibe coding là gì, và bạn vẫn phải làm phần nào?</h2>
+        <p>Trong bài này, vibe coding được hiểu là cách tạo và sửa phần mềm bằng cách mô tả điều mình muốn cho AI, nhận code rồi chạy thử. Cụm từ này được dùng với phạm vi khá rộng. Với người mới, điểm cần phân biệt là mức độ bạn đọc và kiểm soát code, chứ không phải công cụ chat nào đang được sử dụng.</p>
+        <p>Nếu chỉ chép code, thấy cửa sổ mở lên và kết luận “xong”, bạn chưa biết dữ liệu đi đâu, nút bấm hoạt động thế nào hoặc lần sửa tiếp theo làm hỏng phần nào. Hãy dùng AI như người đề xuất cách thực hiện. Bạn giữ vai trò xác định yêu cầu và đối chiếu kết quả.</p>
+        <p><a href="https://docs.github.com/en/copilot/responsible-use/copilot-code-completion" target="_blank" rel="noopener noreferrer">Tài liệu về gợi ý code của GitHub Copilot</a> cũng nhấn mạnh việc xem xét và kiểm tra code được tạo ra. Nguồn này nói về Copilot, không chứng minh rằng mọi công cụ AI có cùng chất lượng hoặc cùng hành vi.</p>
+        <h2 id="chon-bai-tap">2. Chọn bài tập nhỏ đến mức biết ngay khi nào nó sai</h2>
+        <p>Một trang bán hàng có đăng nhập, thanh toán và quản lý đơn kéo theo nhiều điều kiện khó nhận ra bằng mắt. Công cụ đếm caption có ranh giới dễ hiểu hơn. Bạn tự viết vài đầu vào và biết trước kết quả mong muốn.</p>
+        <div class="article-table-wrap"><table><caption>Phạm vi đề xuất cho phiên bản đầu</caption><thead><tr><th>Giữ trong bài tập</th><th>Để sau</th><th>Lý do</th></tr></thead><tbody><tr><td>Ô nhập caption và bộ đếm</td><td>Viết lại caption tự động</td><td>Không trộn bài tập giao diện với dịch vụ AI bên ngoài.</td></tr><tr><td>Nút xóa nội dung</td><td>Lưu lịch sử nhiều thiết bị</td><td>Tránh thêm tài khoản và đồng bộ dữ liệu.</td></tr><tr><td>Chạy bằng một file HTML</td><td>Cài nhiều thư viện</td><td>Dễ mở, đọc và quay về bản trước.</td></tr><tr><td>Quy ước đếm được ghi rõ</td><td>Báo “chuẩn mọi nền tảng”</td><td>Mỗi nơi có thể áp dụng cách giới hạn khác nhau.</td></tr></tbody></table></div>
+        <p>Nguyên tắc này cũng áp dụng khi <a href="/seo/len-ke-hoach-mini-game-dau-tien/">lập kế hoạch mini game đầu tiên</a>: giảm số việc phải hoàn thành cùng lúc, rồi mới thêm tính năng khi phần cốt lõi đã rõ.</p>
+        <h2 id="viet-yeu-cau">3. Viết yêu cầu cho AI trước khi yêu cầu viết code</h2>
+        <p>“Làm cho tôi một công cụ đếm chữ đẹp” còn thiếu nhiều quyết định. Đếm từ hay ký tự? Dấu cách có tính không? Có lưu nội dung không? Bạn nên chốt các điểm đó bằng một brief ngắn, giống cách <a href="/seo/brief-content-cho-nhom-nho/">viết brief content cho nhóm nhỏ</a>.</p>
+        <h3>Mẫu prompt có thể dùng để bắt đầu</h3>
+        <pre><code>Tạo một file HTML tự chứa CSS và JavaScript để đếm ký tự caption.
+Người dùng: người viết content đang kiểm tra bản nháp.
+Đầu vào: một textarea, có nhãn tiếng Việt.
+Đầu ra: số cụm ký tự người dùng nhìn thấy, tính cả dấu cách
+và xuống dòng. Dùng Intl.Segmenter với granularity: "grapheme".
+Nếu trình duyệt không hỗ trợ, hiện thông báo; không âm thầm
+đổi sang cách đếm khác.
+Yêu cầu: cập nhật khi nhập hoặc dán; nút xóa đưa số đếm về 0;
+không gửi dữ liệu ra mạng, không lưu lịch sử, không thêm thư viện.
+Giao diện dùng được bằng bàn phím và trên điện thoại.
+Trước khi đưa code, giải thích ngắn cách đếm và các giới hạn.</code></pre>
+        <p>Prompt này đặt ra một quy ước cho bài tập, không khẳng định đó là quy tắc giới hạn caption của Facebook, Instagram hay nền tảng khác. Khi làm công cụ phục vụ một nền tảng cụ thể, bạn phải kiểm tra tài liệu của nền tảng đó riêng.</p>
+        <h3>Tại sao cần nói rõ cách đếm emoji?</h3>
+        <p>Trong JavaScript, thuộc tính <code>String.length</code> đếm đơn vị mã UTF-16. Một hình emoji có thể gồm nhiều đơn vị hoặc nhiều điểm mã; đếm theo cách đó có thể khác số ký tự người đọc nhìn thấy. <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter" target="_blank" rel="noopener noreferrer">Intl.Segmenter trên MDN</a> mô tả cách chia văn bản theo cụm ký tự với lựa chọn <code>grapheme</code>.</p>
+        <p>Bạn không cần thuộc toàn bộ Unicode để bắt đầu. Nhưng khi hai kết quả đếm khác nhau, cần nhận ra đây có thể là khác quy ước, thay vì liên tục yêu cầu AI “sửa cho đúng” mà chưa nói đúng là thế nào.</p>
+        <h2 id="kiem-thu">4. Kiểm tra bản đầu bằng dữ liệu đã biết đáp án</h2>
+        <p>Lưu code thành file có đuôi <code>.html</code>, mở trong trình duyệt và thử từng trường hợp. Ghi kết quả thực tế vào một cột riêng. Những con số dưới đây là đáp án mong đợi theo brief, không phải kết quả đã chạy của một công cụ có sẵn.</p>
+        <div class="article-table-wrap"><table><caption>Bảng kiểm mẫu cho quy ước đếm cụm ký tự</caption><thead><tr><th>Đầu vào / thao tác</th><th>Mong đợi</th><th>Lỗi có thể phát hiện</th></tr></thead><tbody><tr><td>Để trống</td><td>0</td><td>Giữ số đếm cũ hoặc hiện giá trị không hợp lệ.</td></tr><tr><td><code>Chào bạn</code></td><td>8, tính cả dấu cách</td><td>Bỏ dấu cách khỏi phép đếm.</td></tr><tr><td><code>A</code>, xuống dòng, <code>B</code></td><td>3 với một ký tự xuống dòng</td><td>Tự xóa hoặc bỏ qua xuống dòng.</td></tr><tr><td><code>👨‍👩‍👧‍👦</code></td><td>1 cụm ký tự</td><td>Đếm đơn vị mã thay vì cụm ký tự.</td></tr><tr><td>Dán văn bản rồi bấm Xóa</td><td>Ô trống và số đếm về 0</td><td>Chỉ xóa giao diện, không cập nhật bộ đếm.</td></tr><tr><td>Dùng phím Tab và Enter</td><td>Đến và kích hoạt được nút Xóa</td><td>Nút chỉ dùng được bằng chuột.</td></tr></tbody></table></div>
+        <p>Tiếp theo, thu nhỏ cửa sổ và thử một đoạn dài. Nhãn nhập liệu, số đếm và nút xóa có còn đọc được không? Dữ liệu dài có đẩy nút ra khỏi màn hình không? Đây là phần dễ bị bỏ qua khi chỉ chạy thử một câu ngắn trên laptop.</p>
+        <h2 id="sua-tung-loi">5. Sửa một lỗi mỗi lần, giữ một bản có thể quay lại</h2>
+        <figure class="article-figure"><img src="/assets/portfolio/articles/vibe-coding-test-loop.svg" width="1200" height="630" loading="lazy" alt="Vòng sửa code gồm lưu bản chạy, sửa một yêu cầu, chạy lại bảng kiểm và quyết định giữ hoặc quay về"><figcaption>Mỗi thay đổi cần đi qua bảng kiểm cũ. Một tính năng mới không được làm hỏng chức năng đã có.</figcaption></figure>
+        <p>Trước khi sửa, lưu một bản riêng hoặc tạo commit nếu đã dùng Git. Sau đó gửi AI mô tả có thể tái hiện: đầu vào, thao tác, kết quả thực tế và kết quả mong đợi. Đừng chỉ gửi “vẫn sai”.</p>
+        <blockquote class="article-pullquote">Ví dụ báo lỗi: “Dán ‘Chào bạn’, bộ đếm hiện 7. Theo brief, dấu cách phải được tính nên kết quả cần là 8. Chỉ sửa phần đếm, giữ nguyên giao diện.”</blockquote>
+        <p>Khi nhận bản sửa, yêu cầu AI chỉ ra phần thay đổi và giải thích nguyên nhân. Chạy lại toàn bộ bảng kiểm, kể cả nút xóa và nhập bằng bàn phím. Nếu bản mới phát sinh thêm lỗi, quay về bản trước rồi tách yêu cầu nhỏ hơn.</p>
+        <h2 id="luc-can-hoc-them">6. Khi nào nên dừng để học thêm thay vì tiếp tục prompt?</h2>
+        <p>Dừng thêm tính năng khi bạn không chỉ ra được đoạn nào nhận nội dung, đoạn nào tính số đếm và đoạn nào cập nhật giao diện. Hãy nhờ AI giải thích từng phần, rồi tự đổi một nhãn hoặc một quy tắc nhỏ và quan sát kết quả. HTML, CSS và JavaScript cơ bản sẽ giúp bạn biết mình đang sửa ở lớp nào.</p>
+        <p>Với chức năng gửi dữ liệu, đăng nhập, thanh toán hoặc dùng khóa API, ranh giới bài tập đã thay đổi. Đừng đưa khóa bí mật vào code chạy trong trình duyệt. Công cụ nội bộ chứa dữ liệu khách hàng cũng cần cách xem xét khác với một file đếm caption không lưu nội dung.</p>
+        <p>Đầu ra hợp lý của buổi đầu là một công cụ nhỏ bạn giải thích được, kèm bảng ghi lỗi. Bạn có thể dùng <a href="/seo/kiem-chung-noi-dung-ai/">quy trình kiểm chứng nội dung AI</a> để xem xét cả phần giải thích do AI viết, thay vì tin code và lời giải thích là hai bằng chứng độc lập.</p>
+        <section class="seo-faq-section" id="faq"><h2>Câu hỏi thường gặp</h2>
+          <details class="seo-faq-item"><summary class="faq-question">Không biết lập trình có thử vibe coding được không?</summary><div class="faq-answer"><p>Có thể thử bài tập nhỏ có đầu vào và đầu ra rõ. Tuy nhiên, để tự sửa và sử dụng lâu dài, bạn vẫn cần học cách đọc code, xem lỗi và kiểm tra hành vi. Việc AI tạo được bản đầu không thay thế những kỹ năng đó.</p></div></details>
+          <details class="seo-faq-item"><summary class="faq-question">Có phải mua công cụ AI trả phí ngay không?</summary><div class="faq-answer"><p>Không cần đặt việc mua gói lên trước bài tập. Chọn công cụ hiện có, kiểm tra giới hạn sử dụng của nó và bắt đầu bằng một file nhỏ. Bài viết không yêu cầu một sản phẩm AI cụ thể.</p></div></details>
+          <details class="seo-faq-item"><summary class="faq-question">Chạy không báo lỗi có nghĩa là công cụ đúng chưa?</summary><div class="faq-answer"><p>Chưa. Công cụ có thể chạy nhưng đếm sai, không xóa được dữ liệu hoặc dùng không được bằng bàn phím. Đối chiếu yêu cầu và thử các trường hợp đã biết đáp án mới cho biết phần nào đạt.</p></div></details>
+        </section>
+        <section class="article-sources" id="nguon"><h2>Nguồn tham khảo</h2><div class="sources-list">
+          <a class="source-card" href="https://docs.github.com/en/copilot/responsible-use/copilot-code-completion" target="_blank" rel="noopener noreferrer"><i class="fas fa-code source-icon" aria-hidden="true"></i><div class="source-content"><span class="source-title">GitHub · Copilot inline suggestions</span><span class="source-desc">Vai trò, giới hạn và việc xem xét code do Copilot đề xuất.</span></div></a>
+          <a class="source-card" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter" target="_blank" rel="noopener noreferrer"><i class="fas fa-book source-icon" aria-hidden="true"></i><div class="source-content"><span class="source-title">MDN · Intl.Segmenter</span><span class="source-desc">Phân đoạn văn bản theo cụm ký tự; dùng để xác định quy ước đếm trong ví dụ.</span></div></a>
+          <a class="source-card" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/length" target="_blank" rel="noopener noreferrer"><i class="fas fa-book source-icon" aria-hidden="true"></i><div class="source-content"><span class="source-title">MDN · String.length</span><span class="source-desc">Phân biệt độ dài theo đơn vị mã UTF-16 với ký tự người đọc nhìn thấy.</span></div></a>
+        </div></section>
+      </article>
+      <aside class="article-aside" aria-label="Mục lục và hồ sơ bài"><div class="aside-card"><div class="aside-card-title"><i class="fas fa-list-ol" aria-hidden="true"></i> Mục lục bài viết</div><ul class="toc-list"><li><a class="toc-link" href="#vibe-coding-la-gi">1. Hiểu vai trò của AI</a></li><li><a class="toc-link" href="#chon-bai-tap">2. Chọn bài tập nhỏ</a></li><li><a class="toc-link" href="#viet-yeu-cau">3. Viết yêu cầu</a></li><li><a class="toc-link" href="#kiem-thu">4. Kiểm tra bản đầu</a></li><li><a class="toc-link" href="#sua-tung-loi">5. Sửa từng lỗi</a></li><li><a class="toc-link" href="#luc-can-hoc-them">6. Khi cần học thêm</a></li><li><a class="toc-link" href="#faq">Câu hỏi thường gặp</a></li><li><a class="toc-link" href="#nguon">Nguồn tham khảo</a></li><li><a class="toc-link" href="#seo-blueprint">Hồ sơ On-Page</a></li></ul></div><div class="aside-card"><div class="aside-card-title">Tóm tắt On-Page</div><div class="aside-meta-list"><div class="aside-meta-row"><span>Chủ đề:</span><strong>Vibe coding nhập môn</strong></div><div class="aside-meta-row"><span>Hình ảnh:</span><strong>2 sơ đồ minh họa</strong></div><div class="aside-meta-row"><span>Định dạng:</span><strong>Hướng dẫn + bảng kiểm</strong></div></div></div></aside>
+    </div>
+    <section class="seo-blueprint-box" id="seo-blueprint" aria-labelledby="blueprint-heading">
+      <div class="blueprint-header"><p class="page-kicker">ON-PAGE / HỒ SƠ BIÊN TẬP</p><h2 id="blueprint-heading">Cấu trúc SEO và phạm vi bài viết</h2><p class="blueprint-subtitle">Bài mẫu có AI hỗ trợ biên soạn. Ví dụ, brief và bảng kiểm được thiết kế cho bài viết; chưa có công cụ hay kết quả sử dụng thực tế được công bố.</p></div>
+      <div class="blueprint-section"><h3>Brief và góc triển khai</h3><div class="blueprint-grid-2"><div class="blueprint-card"><span class="card-label">Nhu cầu người đọc</span><div class="card-value">Muốn thử tạo công cụ bằng AI nhưng chưa biết bắt đầu từ đâu và kiểm tra thế nào.</div></div><div class="blueprint-card"><span class="card-label">Đầu ra sau khi đọc</span><div class="card-value">Viết được một yêu cầu nhỏ, giải thích quy ước đếm và lập bảng kiểm trước khi sửa code.</div></div></div></div>
+      <div class="blueprint-section"><h3>Từ khóa và liên kết</h3><p>Từ khóa chính đề xuất: <strong>vibe coding cho người mới</strong>. Cụm hỗ trợ: viết prompt tạo công cụ, kiểm tra code AI, đếm ký tự caption. Chưa có số liệu lượng tìm kiếm hoặc phân tích thứ hạng để xác nhận nhu cầu.</p><p>Liên kết nội bộ đi từ viết brief sang kiểm chứng AI và lập kế hoạch game; mỗi bài giải quyết một phần của việc biến ý tưởng thành đầu ra có thể đánh giá.</p></div>
+      <div class="blueprint-section"><h3>Hồ sơ hình ảnh và nguồn</h3><p>Hai ảnh SVG 1200 × 630 là sơ đồ biên tập tự dựng, được gắn alt và chú thích đúng vai trò. Không dùng hình minh họa làm bằng chứng công cụ đã chạy. Tài liệu kỹ thuật đối chiếu từ GitHub và MDN; không có số liệu khách hàng, thử nghiệm hoặc cam kết hiệu quả.</p></div>
+    </section>
+    <nav class="article-pagination" aria-label="Bài liên quan"><a class="pagination-card" href="/seo/ai-ho-tro-viet-bai-seo/"><span class="pagination-direction">Bài đã có</span><span class="pagination-title">AI hỗ trợ viết bài SEO</span></a><a class="pagination-card" href="/seo/kiem-chung-noi-dung-ai/"><span class="pagination-direction">Đọc tiếp</span><span class="pagination-title">Kiểm chứng nội dung AI</span></a></nav>
   </main>
-  <footer class="practice-footer"><a href="/seo/">Trở lại tuyển tập bài SEO</a> · <a href="/#dich-vu">Trao đổi công việc content</a></footer>
+  <footer class="sample-footer"><div><strong>Khương Tuấn Anh · Portfolio</strong><p>Bài mẫu hướng dẫn về công nghệ.</p></div><a href="/seo/">Quay lại thư viện bài SEO</a></footer>
   <script src="/script.js"></script>
 </body>
 </html>

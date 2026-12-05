@@ -586,7 +586,7 @@ function initScrollReveal() {
 // 5. SMOOTH SCROLL
 function initSmoothScroll() {
   // Reading pages keep native fragment history and keyboard navigation.
-  if (document.body.classList.contains('practice-page')) return;
+  if (document.body.matches('.practice-page, .revised-article')) return;
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       const target = document.querySelector(this.getAttribute('href'));
@@ -769,7 +769,7 @@ function initTableOfContentsScrollSpy() {
 
 // 6.5. FAQ Accordion đóng/mở mượt mà
 function initFaqAccordion() {
-  const faqItems = document.querySelectorAll('.seo-faq-item');
+  const faqItems = document.querySelectorAll('.seo-faq-item:not(details)');
   faqItems.forEach(item => {
     const questionBtn = item.querySelector('.faq-question');
     if (questionBtn) {

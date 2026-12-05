@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Từ yêu cầu bằng lời đến một công cụ nhỏ</title><desc id="desc">Sơ đồ minh họa: bản yêu cầu đếm ký tự nối với cửa sổ công cụ và bảng kiểm thử. Không phải ảnh chụp phần mềm.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d7cbbb" stroke-width=".6"/></pattern></defs>
+<rect width="1200" height="630" fill="#f2ece2"/><rect width="1200" height="630" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" fill="#302e28"><text x="64" y="69" font-size="18" letter-spacing="3" fill="#87513c">VIBE CODING / SƠ ĐỒ MINH HỌA</text><text x="64" y="126" font-size="42" font-weight="bold">Bắt đầu từ một yêu cầu rõ.</text></g>
+<rect x="64" y="184" width="330" height="352" rx="14" fill="#fffdf8" stroke="#c9baaa"/>
+<g font-family="Arial, sans-serif" fill="#302e28"><text x="90" y="225" font-size="20" font-weight="bold">01 / BRIEF</text><text x="90" y="282" font-size="23">Đếm ký tự caption</text><text x="90" y="327" font-size="19">• Chạy trong trình duyệt</text><text x="90" y="368" font-size="19">• Không gửi dữ liệu đi</text><text x="90" y="409" font-size="19">• Có nút xóa nội dung</text><path d="M90 442H365" stroke="#d6cbbd"/><text x="90" y="483" font-size="17" fill="#726a60">Một việc. Một phiên bản nhỏ.</text></g>
+<path d="M410 357H465m-15-12 15 12-15 12" fill="none" stroke="#87513c" stroke-width="3"/>
+<rect x="482" y="184" width="654" height="352" rx="14" fill="#303c37"/>
+<path d="M482 233H1136" stroke="#66766d"/><g fill="#b5c4b1"><circle cx="508" cy="208" r="5"/><circle cx="527" cy="208" r="5"/><circle cx="546" cy="208" r="5"/></g>
+<g font-family="Arial, sans-serif"><text x="516" y="281" font-size="21" fill="#f7f1e6">02 / VIẾT → CHẠY → KIỂM TRA</text><rect x="516" y="312" width="586" height="95" rx="8" fill="#f7f1e6"/><text x="538" y="351" font-size="24" fill="#303c37">Chào bạn</text><text x="538" y="383" font-size="16" fill="#726a60">Ví dụ đầu vào để kiểm thử</text><text x="516" y="456" font-size="20" fill="#e2c7a3">8 ký tự (tính cả dấu cách)</text><text x="516" y="498" font-size="18" fill="#c2d0c0">Thử thêm: rỗng / xuống dòng / emoji</text></g>
+<text x="64" y="591" font-family="Arial, sans-serif" font-size="16" fill="#726a60">MINH HỌA BIÊN TẬP · KHÔNG PHẢI GIAO DIỆN ĐÃ TRIỂN KHAI</text>
+</svg>

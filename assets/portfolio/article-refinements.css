@@ -1,0 +1,48 @@
+/* Small additions to the existing editorial template; legacy pages are unchanged. */
+.revised-article .sample-nav-right { flex-wrap: wrap; }
+.revised-article .article-layout > *, .revised-article .seo-preview-panel { min-width: 0; }
+.revised-article .article-title { text-wrap: balance; }
+.revised-article .article-actions-wrap { flex-wrap: wrap; }
+.revised-article .article-figure img { height: auto; }
+.revised-article pre {
+  overflow-x: auto;
+  padding: 1.2rem;
+  border: 1px solid var(--editorial-line);
+  border-radius: var(--radius-md);
+  background: var(--editorial-paper-subtle);
+  color: var(--editorial-ink);
+  font-size: .85rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.revised-article .editorial-skip { position: fixed; top: -8rem; left: 1rem; z-index: 100; padding: .8rem; background: var(--editorial-paper); color: var(--editorial-ink); }
+.revised-article .editorial-skip:focus { top: 1rem; }
+.revised-article :is(a, button, summary, select):focus-visible { outline: 3px solid var(--editorial-clay); outline-offset: 4px; }
+.revised-article :is(h2, section, article)[id] { scroll-margin-top: 9rem; }
+.revised-article details .faq-answer { max-height: none; padding-bottom: 1rem; }
+.revised-article details:not([open]) .faq-answer { display: none; }
+.revised-article summary.faq-question { display: list-item; padding-right: 2rem; }
+.revised-article .sample-status { white-space: normal; }
+.revised-article .source-card { overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .revised-article .sample-nav { position: relative; flex-direction: column; align-items: stretch; gap: .5rem; padding: .75rem 1rem; }
+  .revised-article .sample-brand { white-space: nowrap; }
+  .revised-article .sample-breadcrumbs { display: none; }
+  .revised-article .sample-nav-right { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: .5rem; overflow: visible; }
+  .revised-article .sample-nav-links { grid-column: 1; grid-row: 1; gap: .25rem; }
+  .revised-article .sample-nav-links a { display: inline-flex; align-items: center; min-height: 44px; padding: .35rem .5rem; white-space: nowrap; }
+  .revised-article .theme-toggle-btn { grid-column: 2; grid-row: 1; width: 44px; height: 44px; }
+  .revised-article .article-quick-select { grid-column: 1 / -1; grid-row: 2; width: 100%; min-width: 0; min-height: 44px; }
+  .revised-article :is(h2, section, article)[id] { scroll-margin-top: 1rem; }
+}
+@media (max-width: 600px) {
+  .revised-article .article-title { font-size: 2rem; }
+  .revised-article .article-deck { font-size: 1rem; }
+  .revised-article .article-brief { grid-template-columns: 1fr; }
+  .revised-article .sample-nav { position: relative; }
+  .revised-article .article-table-wrap { max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .revised-article *, .revised-article *::before, .revised-article *::after { scroll-behavior: auto !important; transition: none !important; }
+}
