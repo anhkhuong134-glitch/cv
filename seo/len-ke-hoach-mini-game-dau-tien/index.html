@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lên kế hoạch mini game đầu tiên: một màn, một luật chơi</title>
+  <meta name="description" content="Thu gọn mini game đầu tiên bằng brief một trang: vòng lặp chơi, danh sách tính năng, kế hoạch bảy buổi và bảng kiểm. Có ví dụ game 2D né vật cản.">
+  <meta name="robots" content="noindex,follow"><link rel="canonical" href="https://cv-two-pi-94.vercel.app/seo/len-ke-hoach-mini-game-dau-tien/">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/common.css"><link rel="stylesheet" href="/assets/portfolio/practice.css">
+</head>
+<body class="practice-page">
+  <a class="practice-skip" href="#noi-dung">Đến nội dung bài</a>
+  <header class="practice-nav"><a href="/">Khương Tuấn Anh / Portfolio</a><nav class="practice-nav-links" aria-label="Điều hướng"><a href="/seo/">Bài SEO</a><a href="/content/">Social</a><a href="/du-an/">Dự án</a><button class="theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">◐</button></nav></header>
+  <main class="practice-main" id="noi-dung">
+    <header class="practice-hero"><span class="draft-label">Bài thực hành có AI hỗ trợ · Chờ chủ hồ sơ duyệt</span><h1>Lên kế hoạch mini game đầu tiên: một màn, một luật chơi</h1><p>Với mini game đầu tiên, hãy viết rõ người chơi làm gì, điều gì khiến lượt chơi kết thúc và cách bắt đầu lại. Giữ bản đầu trong một màn hình. Một game 2D né vật cản là ví dụ phù hợp để tập thu gọn phạm vi trước khi làm hình ảnh.</p><p class="practice-meta">Bản nháp cho portfolio Khương Tuấn Anh · Soạn ngày 05/12/2026 · Kế hoạch minh họa, chưa có game hoặc kết quả playtest</p></header>
+    <div class="practice-layout">
+      <nav class="practice-toc" aria-label="Mục lục"><strong>Trong bài này</strong><ol><li><a href="#pham-vi">Thu gọn ý tưởng</a></li><li><a href="#brief">Brief một trang</a></li><li><a href="#giu-cat">Giữ gì, cắt gì?</a></li><li><a href="#bay-buoi">Kế hoạch bảy buổi</a></li><li><a href="#choi-thu">Kiểm tra bản đầu</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li><li><a href="#nguon">Nguồn và brief biên tập</a></li></ol></nav>
+      <article class="practice-body">
+        <h2 id="pham-vi">Mini game đầu tiên cần nhỏ đến mức nào?</h2>
+        <p>Bản đầu chỉ cần một vòng chơi hoàn chỉnh: bắt đầu, điều khiển, gặp thử thách, kết thúc rồi chơi lại. Chọn một hành động chính, một kiểu thất bại và một cách ghi điểm. Để nhiều màn, trang bị, cốt truyện và chơi mạng sang danh sách sau.</p>
+        <p>“Game phiêu lưu có nghề nghiệp, nuôi thú và xây nhà” mô tả một sản phẩm lớn. “Di chuyển nhân vật để né vật rơi, sống càng lâu điểm càng cao” cho bạn một bài tập có thể kiểm tra ngay. Người mới dễ bị cuốn vào việc vẽ bản đồ hoặc chọn nhân vật trước khi biết thao tác chính có chạy đúng hay không.</p>
+        <p><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Hướng dẫn Your first 2D game của Godot</a> khuyên bắt đầu với 2D khi mới học làm game. Tài liệu cũng nói rõ người học cần có một ít kinh nghiệm lập trình. Nếu chưa từng viết mã, hãy học biến, điều kiện và hàm trước; một lịch làm game ngắn không thay được phần nền tảng này.</p>
+        <h2 id="brief">Bước 1: viết brief một trang cho game né vật cản</h2>
+        <p>Ví dụ dưới đây dùng hình khối để giảm việc phải tìm hoặc vẽ tài nguyên. Những con số là tham số khởi đầu của bài tập, không phải kết quả đã thử nghiệm và cũng không phải công thức để game trở nên hay.</p>
+        <div class="practice-table-wrap" tabindex="0" role="region" aria-label="Brief game mẫu"><table><thead><tr><th>Hạng mục</th><th>Quyết định cho bản đầu</th></tr></thead><tbody>
+          <tr><td>Người chơi làm gì?</td><td>Nhấn phím trái/phải để di chuyển hình vuông ở đáy màn hình.</td></tr>
+          <tr><td>Thử thách</td><td>Vật cản rơi từ trên xuống; nhân vật không đi ra ngoài biên.</td></tr>
+          <tr><td>Điểm và kết thúc</td><td>Điểm theo thời gian sống; chạm vật cản kết thúc lượt.</td></tr>
+          <tr><td>Trạng thái</td><td>Màn bắt đầu → đang chơi → kết thúc → chơi lại.</td></tr>
+          <tr><td>Thông số thử đầu</td><td>Khung thiết kế 640 × 960; nhân vật 240 pixel/giây; thử sinh một vật cản mỗi 1,2 giây. Cần chỉnh sau khi chơi thử.</td></tr>
+          <tr><td>Chưa làm</td><td>Tài khoản, bảng xếp hạng trực tuyến, cửa hàng, nhiều màn và điều khiển cảm ứng.</td></tr>
+        </tbody></table></div>
+        <p>Nếu hai người đọc brief hiểu khác nhau về “thua”, hãy sửa trước khi viết mã. “Chạm là thua ngay” dễ kiểm tra hơn “mất máu theo độ khó”. Bạn cũng cần biết đây là game chơi bằng bàn phím trên laptop, nên chưa phải bản dành cho điện thoại.</p>
+        <h2 id="giu-cat">Bước 2: chia tính năng thành giữ và để sau</h2>
+        <p>Giữ những gì cần cho một lượt chơi: di chuyển, vật cản, va chạm, tính điểm và chơi lại. Không cần trang chọn nhân vật để biết nhân vật có né được vật rơi hay không.</p>
+        <p>Đồ họa đầu tiên có thể là các hình màu khác nhau. Phản hồi tối thiểu là người chơi nhìn được khi nào đã thua và nút nào để chơi lại. Chỉ thêm âm thanh hoặc hiệu ứng sau khi vòng chơi ổn định; nếu dùng tài nguyên bên ngoài, ghi nguồn và điều kiện sử dụng.</p>
+        <p>Mỗi ý tưởng mới nên đi vào một danh sách riêng. “Thêm thú cưng nhặt xu” có thể rất thú vị, nhưng cần luật nhặt, di chuyển, điểm thưởng và giao diện mới. Ghi lại giúp bạn giữ ý tưởng mà không phải triển khai ngay.</p>
+        <h2 id="bay-buoi">Bước 3: chia kế hoạch thành bảy buổi có đầu ra</h2>
+        <p>Lịch dưới đây dành cho việc lập kế hoạch học tập, không bảo đảm hoàn thành trong bảy ngày. Có thể dùng mỗi buổi 60–90 phút cho game; nếu mắc ở nền tảng lập trình, kéo dài buổi đó thay vì bỏ qua lỗi để kịp lịch.</p>
+        <ol><li><strong>Buổi 1 — chốt brief:</strong> hoàn thành bảng trên và chọn một công cụ. Nếu chọn Godot, đọc yêu cầu đầu vào của hướng dẫn và tạo dự án 2D trống.</li><li><strong>Buổi 2 — chỉ làm di chuyển:</strong> hình vuông đi trái/phải, dừng đúng biên; ghi cách xử lý khi giữ hai phím cùng lúc.</li><li><strong>Buổi 3 — thêm một vật cản:</strong> cho nó rơi và biến mất khi ra khỏi màn; chưa cần nhiều loại vật cản.</li><li><strong>Buổi 4 — xác định thua:</strong> kiểm tra va chạm, dừng tính điểm và hiện màn kết thúc. Chốt vùng va chạm có khớp hình nhìn thấy không.</li><li><strong>Buổi 5 — nối vòng chơi:</strong> thêm bắt đầu và chơi lại; mỗi lượt mới phải xóa vật cản cũ và đặt lại điểm.</li><li><strong>Buổi 6 — chạy bảng kiểm:</strong> thử các tình huống dưới đây, sửa lỗi trước khi thêm hiệu ứng.</li><li><strong>Buổi 7 — chuẩn bị bản chia sẻ:</strong> chọn cách chạy phù hợp công cụ; nhờ một người khác tự mở và chơi, ghi lại chỗ họ không hiểu.</li></ol>
+        <p>Hãy kiểm tra sớm cách xuất hoặc chia sẻ bản chơi, không để đến buổi cuối mới biết máy người nhận thiếu thành phần cần thiết. Nếu dùng AI hỗ trợ mã, áp dụng cách <a href="/seo/vibe-coding-cho-nguoi-moi/">chia nhỏ yêu cầu và báo lỗi</a> thay vì yêu cầu công cụ xây cả game trong một lượt.</p>
+        <h2 id="choi-thu">Bước 4: kiểm tra vòng chơi trước khi hỏi game có vui không</h2>
+        <ul><li><strong>Bắt đầu:</strong> ở màn chờ, vật cản chưa sinh và điểm chưa tăng.</li><li><strong>Điều khiển:</strong> nhân vật không vượt biên; tốc độ không thay đổi bất thường khi máy chạy chậm hơn.</li><li><strong>Kết thúc:</strong> va chạm chỉ kết thúc lượt một lần, điểm dừng, thông báo nhìn thấy rõ.</li><li><strong>Chơi lại:</strong> điểm và vị trí được đặt lại; không giữ vật cản hoặc bộ đếm thời gian của lượt trước.</li><li><strong>Chơi liên tiếp:</strong> lặp nhiều lượt, quan sát vật thể đã ra màn có được dọn và game có chậm dần không.</li><li><strong>Người chơi mới:</strong> không giải thích bằng miệng trước; xem họ có biết phím và hiểu lý do thua không.</li></ul>
+        <p>Khi có bản chơi ổn định, mới hỏi người thử về nhịp độ và độ khó. “Bạn bị thua ở đâu?” cho thông tin rõ hơn “Game hay không?”. Ghi quan sát và lời nhận xét nguyên văn; đừng chuyển một phản hồi tích cực thành tỷ lệ hài lòng nếu chưa có phép đo.</p>
+        <p>Để đưa vào portfolio, lưu brief ban đầu, bản chơi, lỗi đã sửa và vài ảnh do bạn tự chụp từ game. Bài <a href="/seo/prototype-rpg-2d/">prototype RPG 2D</a> trong tuyển tập cũ là một hướng khác; chỉ mở rộng sang RPG khi bạn đã tự hoàn thành một vòng chơi nhỏ.</p>
+        <h2 id="hoi-dap">Câu hỏi thường gặp về game đầu tiên</h2>
+        <h3>Có cần mua asset không?</h3><p>Không cần ở bản thử này. Hình khối đủ để kiểm tra luật chơi. Thêm hình ảnh sau giúp bạn tránh mất thời gian chỉnh tài nguyên cho một cơ chế còn đang thay đổi.</p>
+        <h3>Có nên làm chơi mạng ngay không?</h3><p>Không nên trong brief này. Chơi mạng thêm đồng bộ, kết nối và nhiều trường hợp lỗi; chúng không giúp trả lời câu hỏi cơ bản là vòng né vật cản đã chạy đúng chưa.</p>
+        <h3>Khi nào được gọi là đã hoàn thành?</h3><p>Khi người khác mở được bản chia sẻ, tự bắt đầu, chơi đến kết thúc và chơi lại mà không bị lỗi chặn. Sau đó mới quyết định làm đẹp hay chuyển sang bài tập khác.</p>
+        <h2 id="nguon">Nguồn tham khảo và giới hạn</h2>
+        <ul><li><a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html">Godot Docs: Your first 2D game</a> — lựa chọn 2D, một game hoàn chỉnh đơn giản và yêu cầu có kinh nghiệm lập trình cơ bản.</li></ul>
+        <p>Brief, thông số và lịch bảy buổi là phương án minh họa cho bài viết, không trích từ tài liệu Godot và chưa được playtest. Bài này không cung cấp mã game hay tuyên bố chủ hồ sơ đã phát triển game.</p>
+        <details class="practice-brief"><summary>Brief biên tập của bài</summary><dl><dt>Người đọc</dt><dd>Người có laptop, muốn làm game đầu tiên nhưng ý tưởng đang quá rộng.</dd><dt>Từ khóa</dt><dd>Lên kế hoạch mini game đầu tiên. Ý định dự kiến: hướng dẫn; chưa có nghiên cứu lượng tìm kiếm hoặc SERP.</dd><dt>Góc khác biệt</dt><dd>Thu gọn phạm vi, điều kiện hoàn thành và kiểm tra vòng chơi; tránh lặp bài RPG 2D cũ.</dd><dt>Cấu trúc</dt><dd>Đáp án ngắn → brief → quyết định giữ/cắt → lịch → bảng kiểm. Liên kết tới bài vibe coding cho người muốn dùng AI.</dd><dt>Cần bổ sung</dt><dd>Chủ hồ sơ làm prototype, chụp ảnh và lưu ghi chú chơi thử trước khi mô tả như kinh nghiệm cá nhân.</dd></dl></details>
+      </article>
+    </div>
+  </main>
+  <footer class="practice-footer"><a href="/seo/">Trở lại tuyển tập bài SEO</a> · <a href="/seo/kiem-chung-noi-dung-ai/">Cách kiểm chứng thông tin AI</a></footer>
+  <script src="/script.js"></script>
+</body>
+</html>

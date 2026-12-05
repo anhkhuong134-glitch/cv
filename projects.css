@@ -374,6 +374,7 @@
 
 .project-cat-badge {
   display: inline-flex;
+  max-width: 100%;
   align-items: center;
   gap: 6px;
   font-size: 0.76rem;
@@ -382,8 +383,11 @@
   border-radius: var(--radius-pill);
   border: 1px solid transparent;
   letter-spacing: 0.02em;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
+
+.project-cat-badge i { flex-shrink: 0; }
 
 .project-duration {
   font-size: 0.78rem;

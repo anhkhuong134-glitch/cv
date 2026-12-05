@@ -9,7 +9,7 @@ const categoriesConfig = {
     id: "all",
     name: "Tất Cả Dự Án",
     icon: "fas fa-layer-group",
-    desc: "Tuyển tập 4 dự án và đồ án thực chiến tiêu biểu: Website thương mại điện tử Potty.vn (tự tay phát triển 100%), Nghiên cứu thị trường Circle K & GS25, Tuyển tập Content Lab (9 bài viral) và Tuyển tập Bài viết SEO On-Page."
+    desc: "6 hồ sơ gồm website Potty.vn, thiết kế banner, nghiên cứu nhóm Circle K–GS25, thư viện social, thư viện SEO và mini case Tiệm Giấy Màu. Bài thực hành được tách khỏi công việc đã triển khai."
   },
   website: {
     id: "website",
@@ -27,19 +27,19 @@ const categoriesConfig = {
     id: "research",
     name: "Nghiên Cứu Thị Trường",
     icon: "fas fa-chart-pie",
-    desc: "Đồ án nhóm nghiên cứu Circle K & GS25 (sản phẩm thật 160+ trang, khảo sát 93+ người tiêu dùng, bóc tách 7P & SWOT)."
+    desc: "Nghiên cứu Circle K–GS25 của Nhóm Bee Chăm Chỉ, tháng 04/2026; mẫu khảo sát N=93. Đây là sản phẩm nhóm, không phải thành tích cá nhân."
   },
   content: {
     id: "content",
     name: "Kế Hoạch Content",
     icon: "fas fa-pen-nib",
-    desc: "Content Lab tuyển tập 9 bài viết social viral đa ngành (Liên Quân Mobile ĐTDV 2026, Marketing, Laptop, Điện thoại, Trend TikTok) kèm ảnh tư liệu thực tế và phân tích hook-body-cta chuẩn format Facebook."
+    desc: "9 bài social đã có và mini case mới gồm 4 bài, mỗi bài 2 hướng caption, brief hình và lịch 7 ngày. Chưa có dữ liệu đăng bài hoặc hiệu quả kinh doanh."
   },
   seo: {
     id: "seo",
     name: "SEO Content",
     icon: "fas fa-search",
-    desc: "Tuyển tập 18 bài viết SEO On-Page đa ngành dài 2.000 - 2.800 từ kèm SERP Inspector, trích dẫn ảnh chụp thực tế và hồ sơ kỹ thuật On-Page Blueprint 8 phần minh bạch."
+    desc: "Thư viện 21 bài mẫu: 18 bài cũ và 3 bản nháp mới về vibe coding, kiểm chứng nội dung AI và lập kế hoạch mini game. Bài mới có nguồn tham khảo và brief; đang chờ chủ hồ sơ duyệt."
   }
 };
 
@@ -128,14 +128,14 @@ const projectsData = {
     categoryIcon: "fas fa-chart-pie",
     categoryColor: "#38bdf8",
     duration: "Học kỳ 1 — 2026",
-    results: "Báo cáo 160+ trang • 93+ Khảo sát thực tế",
+    results: "Nghiên cứu nhóm • Mẫu khảo sát N=93 • Tháng 04/2026",
     tools: ["Google Forms", "Google Sheets", "Canva"],
     links: [
-      { url: "/content/", icon: "fas fa-layer-group", btnText: "Khám Phá Tuyển Tập (Hub)", title: "Mở trung tâm Content Lab" }
+      { url: "/nghien-cuu/circle-k-gs25/", icon: "fas fa-layer-group", btnText: "Xem nghiên cứu nhóm", title: "Mở tóm tắt nghiên cứu Circle K–GS25" }
     ],
     googleDocUrl: "https://docs.google.com/document/d/1DwkfLBnoLzQpye0wTN1edLt3hCfaGIdbJcxBiiON-5E/edit?tab=t.0",
     buttonText: "Mở Toàn Văn Báo Cáo (160+ Trang)",
-    description: "Khảo sát định lượng & định tính hành vi tiêu dùng Gen Z, giải mã chiến lược 7P Marketing Mix và định vị thương hiệu giữa hai chuỗi CVS 500+ cửa hàng.",
+    description: "Đồ án nghiên cứu nhận thức và thói quen mua sắm tại Circle K–GS25 của Nhóm Bee Chăm Chỉ, tháng 04/2026, với mẫu khảo sát N=93. Xem trang nghiên cứu để đọc phạm vi và tài liệu nhóm.",
     featured: true,
 
     academicInfo: {
@@ -326,118 +326,92 @@ const projectsData = {
     ]
   },
 
-  // ==================== DỰ ÁN 30: TUYỂN TẬP CONTENT LAB (C01 - C04 & 13 BÀI VIRAL) ====================
+  // ==================== DỰ ÁN 30: THƯ VIỆN SOCIAL ĐÃ CÓ ====================
   30: {
     id: 30,
-    title: "Tuyển Tập Content Lab: 9 Bài Viết Social Viral Thực Chiến",
+    title: "Content Lab: 9 bài social mẫu đã có",
     type: "Social Content Strategy & Copywriting Lab",
     category: "content",
     categoryName: "Kế Hoạch Content",
     categoryIcon: "fas fa-pen-nib",
     categoryColor: "#df7900",
     duration: "10/2026",
-    results: "9 Bài viết viral thực chiến đa ngành • Ảnh tư liệu thực tế • Hook & Caption chuẩn Facebook",
+    results: "9 bài mẫu • Nhiều chủ đề • Chưa có dữ liệu đăng bài",
     tools: ["Content Strategy", "Social Copywriting", "Editorial Planning", "Carousel Design", "Storyboarding"],
-    description: "Tuyển tập 9 bài viết social viral đa ngành (Liên Quân Mobile ĐTDV 2026, Marketing, Laptop sinh viên, Smartphone quay chụp, Trend TikTok) có hook giữ chân người xem, caption chuẩn format Facebook và ảnh chụp thực tế dưới bài (không dùng ảnh AI).",
+    description: "9 bài social mẫu về game, thiết bị, marketing và lối sống. Giữ lại nội dung để xem cách viết hook, thân bài và CTA; thông tin chuyên ngành, giá và nguồn ảnh cần rà soát trước khi dùng lại. Không công bố tương tác hoặc thành tích viral.",
     featured: true,
     links: [
-      { url: "/content/", icon: "fas fa-layer-group", btnText: "Khám Phá Tuyển Tập (Hub)", title: "Mở trung tâm Content Lab (9 Bài Viral)" }
+      { url: "/content/", icon: "fas fa-layer-group", btnText: "Đọc thư viện social", title: "Mở 9 bài social mẫu và mini case mới" }
     ],
-    academicInfo: {
-      institution: "VTC Academy",
-      instructor: "Đồ Án Content Marketing",
-      class: "Social Content Strategy & Copywriting 2026",
-      team: "Khương Tuấn Anh (Biên tập & Lập kế hoạch)",
-      time: "Tháng 10/2026",
-      docPages: "9 Bài viết viral đa ngành"
-    },
-    executiveSummary: "Hệ thống nội dung đa kênh tập trung giải quyết bài toán giao tiếp thực tế: chuyển đổi insight người dùng thành kế hoạch tuần có định hướng rõ ràng, loại bỏ ngôn từ sáo rỗng, và thử nghiệm các định dạng bài đăng tương tác cao (Carousel chia sẻ kinh nghiệm, Story thăm dò ý kiến, Video ngắn phân cảnh).",
+    executiveSummary: "Thư viện chín bài social đã có để đối chiếu cách mở bài, chia ý và đặt CTA. Chưa có bằng chứng xuất bản hoặc dữ liệu tương tác; nội dung cũ chưa được kiểm chứng lại toàn bộ.",
     kpis: [
-      { number: "4", label: "Case Study tuần chi tiết", icon: "fas fa-calendar-alt" },
-      { number: "13", label: "Bài viết viral thực chiến", icon: "fas fa-fire" },
-      { number: "24", label: "Slide Carousel thiết kế", icon: "fas fa-clone" },
-      { number: "100%", label: "Ảnh chụp tư liệu thực tế", icon: "fas fa-camera" }
-    ],
-    surveyData: [
-      { number: "Nhóm 1", tag: "Esports & Game", title: "Liên Quân Mobile ĐTDV 2026 & Tướng Mới", desc: "bài viết phân tích tướng mới Evita Chung kết ĐTDV Mùa Đông 2026, tướng mới Heino, highlight lật kèo 1HP và chiến thuật meta." },
-      { number: "Nhóm 2", tag: "Marketing 2026", title: "Xu Hướng De-influencing & AI Customer Insight", desc: "2 bài viết giải mã xu hướng KOC chân thực trên TikTok Shop và quy trình ứng dụng GenAI đào sâu insight khách hàng." },
-      { number: "Nhóm 3", tag: "Thiết Bị", title: "Laptop Sinh Viên & Điện Thoại Quay Chụp", desc: "3 bài viết tư vấn chọn laptop học tập 15-20 triệu, cảnh báo bẫy thermal throttling và so sánh smartphone làm content." },
-      { number: "Nhóm 4", tag: "Trend TikTok", title: "CapCut Template, Lối Sống Low-Buy & Deep Work", desc: "3 bài viết bóc tách công thức Hook 3 giây beat drop, trào lưu tiêu dùng bền vững và phương pháp chống burnout." }
-    ],
-    recommendations: {
-      circleK: [
-        { title: "Liên kết chéo đa định dạng", desc: "Mỗi case study đều tích hợp liên kết trực tiếp tới Brand Identity, Web Concept và Mẫu biểu tải về thực tế." },
-        { title: "Thực nghiệm tương tác", desc: "Các bài đăng đều có phân tích cơ chế tạo thảo luận cộng đồng và giữ chân người đọc." }
-      ],
-      gs25: [
-        { title: "Trung thực về kết quả", desc: "Ghi nhận minh bạch trạng thái dự án thực hành học tập và portfolio cá nhân, không khai khống số liệu ảo." },
-        { title: "Chuẩn hóa giọng điệu thương hiệu", desc: "Mỗi thương hiệu giả định có một Tone of Voice nhất quán, tránh lẫn lộn phong cách viết." }
-      ]
-    }
+      { number: "9", label: "Bài mẫu đã có", icon: "fas fa-file-alt" },
+      { number: "Nháp", label: "Chưa có dữ liệu đăng bài", icon: "fas fa-pen-nib" }
+    ]
   },
 
   // ==================== DỰ ÁN 5: BỘ BÀI SEO MẪU (SEO) ====================
   5: {
     id: 5,
-    title: "Tuyển Tập 18 Bài Viết SEO On-Page Đa Ngành & Technical Blueprint",
+    title: "Thư viện 21 bài SEO mẫu: AI, vibe coding và làm game",
     type: "SEO Content & Technical On-Page Lab",
     category: "seo",
     categoryName: "SEO Content",
     categoryIcon: "fas fa-search",
     categoryColor: "#df7900",
-    duration: "10/2026",
-    results: "18 Bài viết mẫu chuyên sâu • SERP Inspector • Bảng 8 phần Blueprint Masterclass",
-    tools: ["On-Page SEO", "Schema.org", "Keyword Research", "SERP Simulator", "E-E-A-T"],
-    description: "Tuyển tập 18 bài viết chuẩn On-Page SEO dài 2.000 - 2.800 từ trải dài qua nhiều nhóm ngành (Thâm Hụt Calo Giảm Mỡ, Tài Chính Gen Z, Gaming Liên Quân Mobile, Công nghệ AI, Gunpla, Phần cứng PC, Anime Manga, Game Dev 2D, F&B Cà phê, Thời trang Canvas, Văn phòng phẩm, Cây cảnh, Du lịch, Quản trị Content, Điện thoại, Laptop, Spa, Skincare). Mỗi bài đều có mô phỏng SERP và hồ sơ kỹ thuật 8 phần minh bạch.",
+    duration: "Cập nhật nháp 05/12/2026",
+    results: "21 bài mẫu • 3 bản nháp mới có AI hỗ trợ • Chờ chủ hồ sơ duyệt",
+    tools: ["On-Page SEO", "Content Brief", "Source Checking", "AI Tools"],
+    description: "18 bài cũ được giữ đường dẫn, bổ sung 3 bài về vibe coding cho người mới, kiểm chứng nội dung AI và lập kế hoạch mini game. Bài mới có nguồn, checklist và brief biên tập; chưa có dữ liệu thứ hạng. Nội dung cũ chưa được rà soát lại toàn bộ.",
     featured: true,
     links: [
-      { url: "/seo/", icon: "fas fa-search", btnText: "Xem Tuyển Tập 18 Bài Viết", title: "Mở hub 18 bài SEO chuyên sâu" },
-      { url: "/seo/cach-tham-hut-calo-giam-mo/", icon: "fas fa-heart-pulse", btnText: "Xem Bài 17 (Thâm Hụt Calo)", title: "Mở bài viết Thâm Hụt Calo" },
-      { url: "/seo/quan-ly-tai-chinh-gen-z/", icon: "fas fa-coins", btnText: "Xem Bài 18 (Tài Chính Gen Z)", title: "Mở bài viết Tài Chính Gen Z" },
-      { url: "/seo/cach-leo-rank-lien-quan-mobile/", icon: "fas fa-gamepad", btnText: "Xem Bài 16 (Liên Quân Mobile)", title: "Mở bài viết Leo rank Liên Quân" }
+      { url: "/seo/", icon: "fas fa-search", btnText: "Xem 21 bài mẫu", title: "Mở thư viện SEO" },
+      { url: "/seo/vibe-coding-cho-nguoi-moi/", icon: "fas fa-code", btnText: "Vibe coding", title: "Đọc bản nháp vibe coding cho người mới" },
+      { url: "/seo/kiem-chung-noi-dung-ai/", icon: "fas fa-check", btnText: "Kiểm chứng AI", title: "Đọc quy trình kiểm tra bản nháp AI" },
+      { url: "/seo/len-ke-hoach-mini-game-dau-tien/", icon: "fas fa-gamepad", btnText: "Mini game đầu tiên", title: "Đọc kế hoạch mini game" }
     ],
-    academicInfo: {
-      institution: "VTC Academy",
-      instructor: "Khóa Học SEO & Content Automation",
-      class: "SEO On-Page & Technical Writing 2026",
-      team: "Khương Tuấn Anh (Nghiên cứu & Biên tập)",
-      time: "Tháng 10/2026",
-      docPages: "11 Bài On-Page & 11 Bảng Blueprint"
-    },
-    executiveSummary: "Tuyển tập bài viết On-Page SEO chứng minh năng lực triển khai nội dung chuyên sâu, chuẩn hóa cấu trúc heading H1-H3, tối ưu Featured Snippet TL;DR, đan cài liên kết nội bộ tự nhiên, dẫn nguồn sơ cấp bảo chứng và xây dựng hồ sơ kỹ thuật On-Page Blueprint 8 phần minh bạch.",
+    executiveSummary: "Thư viện thực hành cách xác định người đọc, đặt dàn ý, dẫn nguồn và biên tập bài hướng dẫn. Ba bản nháp mới có AI hỗ trợ, chưa được chủ hồ sơ duyệt và chưa đại diện cho trải nghiệm triển khai của chủ hồ sơ.",
     kpis: [
-      { number: "11", label: "Bài viết On-Page chuyên sâu", icon: "fas fa-file-alt" },
-      { number: "6", label: "Nhóm ngành đa dạng", icon: "fas fa-cubes" },
-      { number: "8", label: "Phần trong On-Page Blueprint", icon: "fas fa-code" },
-      { number: "100%", label: "Ảnh bản quyền / Unsplash có nguồn", icon: "fas fa-image" }
+      { number: "21", label: "Bài trong thư viện", icon: "fas fa-file-alt" },
+      { number: "3", label: "Bản nháp mới có nguồn", icon: "fas fa-link" },
+      { number: "18", label: "Bài cũ giữ đường dẫn", icon: "fas fa-folder-open" }
+    ]
+  },
+  31: {
+    id: 31,
+    title: "Tiệm Giấy Màu: một tuần content social",
+    type: "Mini case giả định · Bản nháp có AI hỗ trợ",
+    category: "content",
+    categoryName: "Kế Hoạch Content",
+    categoryIcon: "fas fa-pen-nib",
+    categoryColor: "#df7900",
+    duration: "Bản nháp 05/12/2026",
+    results: "4 bài × 2 caption • Brief hình • Lịch 7 ngày đề xuất",
+    tools: ["Content Brief", "Social Copywriting", "Editorial Planning", "AI Tools"],
+    description: "Bộ nội dung cho tiệm văn phòng phẩm giả định, từ brief và ba tuyến nội dung đến caption, brief hình và khung đo lường. Chưa thiết kế ảnh, chưa đăng bài, chưa có khách hàng hoặc số liệu; chờ chủ hồ sơ duyệt.",
+    featured: true,
+    authorshipNote: "Bản thực hành có AI hỗ trợ soạn và tổ chức nội dung; chủ hồ sơ cần đọc, sửa và duyệt trước khi dùng ứng tuyển.",
+    links: [
+      { url: "/content/tiem-giay-mau/", icon: "fas fa-file-lines", btnText: "Đọc mini case", isPrimary: true, title: "Xem brief, caption và lịch nội dung Tiệm Giấy Màu" }
     ],
-    surveyData: [
-      { number: "Nhóm 1", tag: "Tech & Gaming", title: "AI Content, Gunpla, Build PC, Dragon Ball, Game Dev", desc: "5 bài viết kỹ thuật và sở thích cá nhân dài 2.500 từ có ảnh thực tế và kiểm chứng thông số chuyên sâu." },
-      { number: "Nhóm 2", tag: "Lifestyle & F&B", title: "Cà phê pha phin, Túi Canvas, Sổ tay Planner, Cây cảnh, Du lịch", desc: "5 bài viết phong cách sống hướng dẫn người đọc lựa chọn sản phẩm từ tình huống sử dụng hàng ngày." },
-      { number: "Nhóm 3", tag: "Management", title: "Mẫu Brief Content SEO cho nhóm nhỏ", desc: "Bài viết phương pháp luận chuẩn hóa quy trình giao việc, kiểm soát bản nháp AI và nghiệm thu 15 tiêu chí On-Page." }
-    ],
-    recommendations: {
-      circleK: [
-        { title: "Bảng On-Page Blueprint 8 phần", desc: "Mỗi bài viết đều có hồ sơ minh bạch: Brief, Chùm từ khóa, Voice guide, Silo liên kết, Nguồn sơ cấp, Kế hoạch backlink, Audit ảnh và Đánh giá E-E-A-T." },
-        { title: "SERP Preview Inspector", desc: "Thanh mô phỏng hiển thị Google trên máy tính và điện thoại giúp biên tập thẻ tiêu đề và mô tả chuẩn SEO." }
-      ],
-      gs25: [
-        { title: "Không cam kết thứ hạng ảo", desc: "Ghi nhận minh bạch trạng thái 'Bài mẫu concept portfolio, chưa có dữ liệu click/CTR thực tế' để đảm bảo tính trung thực." },
-        { title: "Cấu trúc 2 cột linh hoạt", desc: "Bố cục đọc nội dung chính kèm cột bên Sticky Aside hiển thị mục lục điều hướng động và thẻ bài viết tiếp theo." }
-      ]
-    }
+    kpis: [
+      { number: "4", label: "Chủ đề bài feed", icon: "fas fa-file-alt" },
+      { number: "8", label: "Phương án caption để chọn", icon: "fas fa-pen-nib" },
+      { number: "7", label: "Ngày trong lịch đề xuất", icon: "fas fa-calendar-alt" }
+    ]
   }
-};;
+};
 
 // ================== CÁC CHỨC NĂNG ĐIỀU HƯỚNG & HELPER ==================
 
-// Bảng ánh xạ 13 đồ án và case study sang URL showcase chuyên sâu tương ứng
+// URL chính của các hồ sơ dự án.
 const projectPrimaryUrls = {
   10: "/du-an/potty-vn/",
   4: "/du-an/thiet-ke-banner/",
   1: "/nghien-cuu/circle-k-gs25/",
   30: "/content/",
-  5: "/seo/"
+  5: "/seo/",
+  31: "/content/tiem-giay-mau/"
 };
 
 function goToProject(projectId) {
@@ -507,6 +481,13 @@ function initThemeToggle() {
 }
 
 function updateThemeIcon(btn, theme) {
+  const label = theme === 'light' ? 'Chuyển sang giao diện tối' : 'Chuyển sang giao diện sáng';
+  btn.setAttribute('aria-label', label);
+  if (btn.closest('.practice-nav')) {
+    btn.textContent = theme === 'light' ? '◐' : '☀';
+    btn.setAttribute('title', label);
+    return;
+  }
   if (theme === 'light') {
     btn.innerHTML = '<i class="fas fa-moon"></i>';
     btn.setAttribute('title', 'Chuyển sang Giao diện Tối');
@@ -604,6 +585,8 @@ function initScrollReveal() {
 
 // 5. SMOOTH SCROLL
 function initSmoothScroll() {
+  // Reading pages keep native fragment history and keyboard navigation.
+  if (document.body.classList.contains('practice-page')) return;
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       const target = document.querySelector(this.getAttribute('href'));
@@ -671,12 +654,13 @@ function initSerpFilterAndSearch() {
   const resultsList = document.querySelector('.search-results-list');
   const articles = document.querySelectorAll('.google-search-result');
   const countIndicator = document.getElementById('serpCountText');
+  const emptyState = document.getElementById('serpEmptyState');
   const viewBtns = document.querySelectorAll('.view-btn');
 
   if (!resultsList || articles.length === 0) return;
 
-  let activeCategory = 'all';
-  let searchQuery = '';
+  let activeCategory = document.querySelector('.filter-pill.active')?.getAttribute('data-category') || 'all';
+  let searchQuery = searchInput?.value.trim().toLowerCase() || '';
 
   function filterResults() {
     let visibleCount = 0;
@@ -700,6 +684,7 @@ function initSerpFilterAndSearch() {
     if (countIndicator) {
       countIndicator.textContent = `Hiển thị ${visibleCount}/${articles.length} bài viết SEO`;
     }
+    if (emptyState) emptyState.hidden = visibleCount !== 0;
   }
 
   if (searchInput) {
@@ -724,8 +709,12 @@ function initSerpFilterAndSearch() {
 
   filterPills.forEach(pill => {
     pill.addEventListener('click', () => {
-      filterPills.forEach(p => p.classList.remove('active'));
+      filterPills.forEach(p => {
+        p.classList.remove('active');
+        p.setAttribute('aria-pressed', 'false');
+      });
       pill.classList.add('active');
+      pill.setAttribute('aria-pressed', 'true');
       activeCategory = pill.getAttribute('data-category') || 'all';
       filterResults();
     });
@@ -734,8 +723,12 @@ function initSerpFilterAndSearch() {
   // Chuyển đổi giao diện danh sách SERP / Grid Cards
   viewBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      viewBtns.forEach(b => b.classList.remove('active'));
+      viewBtns.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
       btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
       const mode = btn.getAttribute('data-view');
       if (mode === 'grid') {
         resultsList.classList.add('grid-view');
@@ -744,6 +737,10 @@ function initSerpFilterAndSearch() {
       }
     });
   });
+  filterPills.forEach(pill => pill.setAttribute('aria-pressed', String(pill.getAttribute('data-category') === activeCategory)));
+  viewBtns.forEach(btn => btn.setAttribute('aria-pressed', String(btn.classList.contains('active'))));
+  if (clearBtn) clearBtn.style.display = searchQuery ? 'inline-block' : 'none';
+  filterResults();
 }
 
 // 6.4. Mục lục thông minh Scroll Spy

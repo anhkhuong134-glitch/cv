@@ -28,28 +28,28 @@
       <i class="fas fa-briefcase"></i> SHOWCASE & CASE STUDIES
     </div>
     <h1>Content <span>& Case</span></h1>
-    <p>Dự án thực tế và đồ án học tập: từ website thương mại điện tử potty.vn tự tay xây dựng 100%, kế hoạch social, đến các bài viết SEO On-Page chuyên sâu.</p>
+    <p>Sáu hồ sơ gồm website, thiết kế, nghiên cứu nhóm và thư viện nội dung. Bài thực hành và mini case giả định được ghi rõ, không trình bày như chiến dịch khách hàng.</p>
 
     <!-- QUICK STATS BAR -->
     <div class="quick-stats-strip">
       <div class="stat-box">
-        <span class="stat-val" id="totalProjectsCount">5</span>
-        <span class="stat-lbl">Dự án & đồ án thực chiến</span>
+        <span class="stat-val" id="totalProjectsCount">6</span>
+        <span class="stat-lbl">Hồ sơ dự án và tuyển tập</span>
       </div>
       <div class="stat-divider"></div>
       <div class="stat-box">
-        <span class="stat-val">160+</span>
-        <span class="stat-lbl">Trang báo cáo nhóm</span>
+        <span class="stat-val">N=93</span>
+        <span class="stat-lbl">Mẫu khảo sát của nhóm</span>
       </div>
       <div class="stat-divider"></div>
       <div class="stat-box">
         <span class="stat-val">9</span>
-        <span class="stat-lbl">Bài viết viral social</span>
+        <span class="stat-lbl">Bài social mẫu đã có</span>
       </div>
       <div class="stat-divider"></div>
       <div class="stat-box">
-        <span class="stat-val">15+</span>
-        <span class="stat-lbl">Bài viết SEO On-Page</span>
+        <span class="stat-val">21</span>
+        <span class="stat-lbl">Bài SEO, gồm 3 nháp mới</span>
       </div>
     </div>
   </header>
@@ -61,7 +61,7 @@
       <!-- Ô TÌM KIẾM THÔNG MINH -->
       <div class="search-box">
         <i class="fas fa-search search-icon"></i>
-        <input type="text" id="searchInput" class="search-input" placeholder="Tìm kiếm theo tên dự án, công cụ (Canva, Sheets...), từ khóa...">
+        <input type="text" id="searchInput" class="search-input" aria-label="Tìm dự án theo tên hoặc công cụ" placeholder="Tìm kiếm theo tên dự án, công cụ (Canva, Sheets...), từ khóa...">
         <button id="clearSearchBtn" class="clear-search-btn" title="Xóa tìm kiếm" style="display: none;">
           <i class="fas fa-times"></i>
         </button>
@@ -82,7 +82,7 @@
       <div class="cat-info-text">
         <div class="cat-info-top">
           <h2 id="catInfoTitle">Tất Cả Dự Án</h2>
-          <span class="cat-count-pill" id="catCountPill">4 đồ án</span>
+          <span class="cat-count-pill" id="catCountPill" role="status" aria-live="polite">6 hồ sơ</span>
         </div>
         <p id="catInfoDesc">Case học tập và concept cá nhân trong Content, Social, SEO và thiết kế truyền thông.</p>
       </div>
@@ -91,6 +91,7 @@
 
   <!-- LƯỚI DANH SÁCH DỰ ÁN -->
   <main class="projects-container">
+    <noscript><p>Bật JavaScript để lọc dự án, hoặc đọc trực tiếp <a href="/seo/">bài SEO mẫu</a>, <a href="/content/">bài social</a> và <a href="/content/tiem-giay-mau/">mini case Tiệm Giấy Màu</a>.</p></noscript>
     <div class="projects-grid" id="projectsGrid">
       <!-- JavaScript sẽ tự động render các thẻ dự án vào đây -->
     </div>
@@ -116,7 +117,7 @@
       // 1. Khởi tạo thanh bộ lọc danh mục với số lượng động
       function renderCategoryPills() {
         const counts = getCategoryCounts();
-        if (totalProjectsCountEl) totalProjectsCountEl.textContent = counts.all || 7;
+        if (totalProjectsCountEl) totalProjectsCountEl.textContent = counts.all ?? 0;
 
         filterPillsBar.innerHTML = Object.keys(categoriesConfig).map(catKey => {
           const cat = categoriesConfig[catKey];
@@ -124,7 +125,7 @@
           const isActive = catKey === currentCategory ? 'active' : '';
 
           return `
-            <button class="filter-pill ${isActive}" data-category="${catKey}">
+            <button class="filter-pill ${isActive}" data-category="${catKey}" aria-pressed="${catKey === currentCategory}">
               <i class="${cat.icon}"></i>
               <span>${cat.name}</span>
               <span class="pill-count">${count}</span>
@@ -187,7 +188,7 @@
               <div class="card-authorship-callout">
                 <i class="fas fa-award"></i>
                 <div class="authorship-text">
-                  <strong>Khẳng định tác quyền:</strong> ${project.authorshipNote}
+                  <strong>Vai trò và phạm vi:</strong> ${project.authorshipNote}
                 </div>
               </div>
             ` : '';
@@ -241,7 +242,7 @@
 
               ${previewImageHtml}
 
-              <h3>${project.title}</h3>
+              <h3><a href="${projectPrimaryUrls[id] || '/du-an/'}" style="color: inherit; text-decoration: none;">${project.title}</a></h3>
               <p class="project-desc">${project.description || ''}</p>
 
               ${authorshipHtml}
@@ -282,8 +283,12 @@
       filterPillsBar.addEventListener('click', (e) => {
         const pill = e.target.closest('.filter-pill');
         if (pill) {
-          document.querySelectorAll('.filter-pill').forEach(btn => btn.classList.remove('active'));
+          document.querySelectorAll('.filter-pill').forEach(btn => {
+            btn.classList.remove('active');
+            btn.setAttribute('aria-pressed', 'false');
+          });
           pill.classList.add('active');
+          pill.setAttribute('aria-pressed', 'true');
           currentCategory = pill.getAttribute('data-category');
           renderProjects();
         }
