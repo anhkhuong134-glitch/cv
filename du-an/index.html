@@ -36,65 +36,6 @@
         <span class="stat-val" id="totalProjectsCount">6</span>
         <span class="stat-lbl">Hồ sơ dự án và tuyển tập</span>
       </div>
-      <div class="stat-divider"></div>
-      <div class="stat-box">
-        <span class="stat-val">N=93</span>
-        <span class="stat-lbl">Mẫu khảo sát của nhóm</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-box">
-        <span class="stat-val">9</span>
-        <span class="stat-lbl">Bài social mẫu đã có</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-box">
-        <span class="stat-val">21</span>
-        <span class="stat-lbl">Bài SEO, gồm 3 nháp mới</span>
-      </div>
-    </div>
-  </header>
-
-  <!-- TOOLBAR: BỘ LỌC DANH MỤC & TÌM KIẾM -->
-  <section class="toolbar-section">
-    <div class="toolbar-container">
-
-      <!-- Ô TÌM KIẾM THÔNG MINH -->
-      <div class="search-box">
-        <i class="fas fa-search search-icon"></i>
-        <input type="text" id="searchInput" class="search-input" aria-label="Tìm dự án theo tên hoặc công cụ" placeholder="Tìm kiếm theo tên dự án, công cụ (Canva, Sheets...), từ khóa...">
-        <button id="clearSearchBtn" class="clear-search-btn" title="Xóa tìm kiếm" style="display: none;">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-
-      <!-- THANH DANH MỤC (CATEGORY FILTER TABS) -->
-      <div class="filter-pills-bar" id="filterPillsBar">
-        <!-- Render động từ JavaScript để tự cập nhật số lượng dự án -->
-      </div>
-
-    </div>
-  </section>
-
-  <!-- KHU VỰC THÔNG TIN DANH MỤC ĐANG CHỌN -->
-  <div class="category-header-wrap" id="categoryHeaderWrap">
-    <div class="category-info-card">
-      <div class="cat-info-icon" id="catInfoIcon"><i class="fas fa-layer-group"></i></div>
-      <div class="cat-info-text">
-        <div class="cat-info-top">
-          <h2 id="catInfoTitle">Tất Cả Dự Án</h2>
-          <span class="cat-count-pill" id="catCountPill" role="status" aria-live="polite">6 hồ sơ</span>
-        </div>
-        <p id="catInfoDesc">Case học tập và concept cá nhân trong Content, Social, SEO và thiết kế truyền thông.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- LƯỚI DANH SÁCH DỰ ÁN -->
-  <main class="projects-container">
-    <noscript><p>Bật JavaScript để lọc dự án, hoặc đọc trực tiếp <a href="/seo/">bài SEO mẫu</a>, <a href="/content/">bài social</a> và <a href="/content/tiem-giay-mau/">mini case Tiệm Giấy Màu</a>.</p></noscript>
-    <div class="projects-grid" id="projectsGrid">
-      <!-- JavaScript sẽ tự động render các thẻ dự án vào đây -->
-    </div>
 <html lang="vi" data-theme="light">
 <head>
 <meta charset="UTF-8">
@@ -140,7 +81,7 @@ let currentCategory='all';let currentSearchQuery='';
 const projectOrder=[5,10,30,1,4,31];
 if(categoriesConfig.seo)categoriesConfig.seo.desc='Thư viện 24 bài SEO mẫu: 3 bài SAYU skincare mới, 3 bài vibe coding/AI/game và 18 bài cũ giữ đường dẫn. Bài mới có brief và nguồn tham khảo; chưa có dữ liệu thứ hạng.';
 if(categoriesConfig.website)categoriesConfig.website.desc='Website WordPress/WooCommerce Potty.vn được cấu trúc lại thành web thương mại điện tử demo: sản phẩm, bộ lọc, giỏ hàng, coupon và VietQR.';
-if(projectsData[5]){projectsData[5].title='Thư viện 24 bài SEO mẫu: SAYU skincare, AI và làm game';projectsData[5].duration='Cập nhật 16/12/2026';projectsData[5].description='24 bài SEO mẫu gồm 3 bài SAYU skincare mới về routine da dầu mụn, kiểm tra Effaclar/B5+ và routine da hỗn hợp thiên dầu đi học; 3 bài vibe coding, kiểm chứng AI, mini game; 18 bài cũ giữ đường dẫn. Bài mới có brief, nguồn và phạm vi rõ, không khẳng định thứ hạng.';projectsData[5].results='24 bài mẫu • 6 bài mới • Ảnh web có ghi nguồn';projectsData[5].kpis=[{number:'24',label:'Bài SEO mẫu'},{number:'3',label:'Bài SAYU mới'},{number:'18',label:'Bài cũ giữ link'}];projectsData[5].frameworks=['SAYU Skincare','Search Intent','Content Brief','Source Checking'];}
+if(projectsData[5]){projectsData[5].title='Thư viện 24 bài SEO mẫu: SAYU skincare, AI và làm game';projectsData[5].duration='Cập nhật 16/12/2026';projectsData[5].description='24 bài SEO mẫu gồm 3 bài SAYU skincare mới về routine da dầu mụn, kiểm tra Effaclar/B5+ và routine da hỗn hợp thiên dầu đi học; 3 bài vibe coding, kiểm chứng AI, mini game; 18 bài cũ giữ đường dẫn. Bài mới có brief, nguồn và phạm vi rõ, không khẳng định thứ hạng.';projectsData[5].results='24 bài mẫu • 6 bài mới • Ảnh web có ghi nguồn';projectsData[5].kpis=[{number:'24',label:'Bài SEO mẫu'},{number:'3',label:'Bài SAYU mới'},{number:'18',label:'Bài cũ giữ link'}];projectsData[5].frameworks=['SAYU Skincare','Search Intent','Content Brief','Source Checking'];if(projectsData[5].links)projectsData[5].links=projectsData[5].links.map(l=>({...l,btnText:l.btnText.replace('21','24')}));}
 if(projectsData[10]){projectsData[10].type='Website WordPress/WooCommerce · Demo thương mại điện tử';projectsData[10].description='Website WordPress/WooCommerce tinh dầu Potty.vn được cấu trúc lại thành web thương mại điện tử demo: 18 sản phẩm, bộ lọc, trang chi tiết, giỏ hàng, coupon, đăng nhập Gmail và thanh toán VietQR. Google Merchant Center đã kết nối, sản phẩm đang chờ Google duyệt.';projectsData[10].authorshipNote='Tuấn Anh cấu trúc lại giao diện và luồng thương mại điện tử trên WordPress/WooCommerce cho mục đích học tập/demo; không trình bày như doanh thu hay chiến dịch khách hàng.';projectsData[10].kpis=[{number:'18',label:'Sản phẩm trên web'},{number:'Woo',label:'Cửa hàng & giỏ hàng'},{number:'VietQR',label:'Thanh toán chuyển khoản'},{number:'SEO',label:'Cấu trúc trang & meta'}];projectsData[10].tools=['WordPress','WooCommerce','UI/UX Design','VietQR','HTML & CSS'];}
 if(projectsData[31]){projectsData[31].type='Mini case giả định';projectsData[31].description='Bộ nội dung cho tiệm văn phòng phẩm giả định, từ brief và ba tuyến nội dung đến caption, brief hình và khung đo lường. Chưa thiết kế ảnh, chưa đăng bài, chưa có khách hàng hoặc số liệu.';projectsData[31].authorshipNote='Bản thực hành content social; dùng để xem cách triển khai brief, tuyến nội dung và caption.';}
 function renderCategoryPills(){const counts=getCategoryCounts();if(totalProjectsCountEl)totalProjectsCountEl.textContent=counts.all??0;filterPillsBar.innerHTML=Object.keys(categoriesConfig).map(catKey=>{const cat=categoriesConfig[catKey];const count=counts[catKey]||0;const isActive=catKey===currentCategory?'active':'';return `<button class="filter-pill ${isActive}" data-category="${catKey}" aria-pressed="${catKey===currentCategory}"><i class="${cat.icon}"></i><span>${cat.name}</span><span class="pill-count">${count}</span></button>`;}).join('');}
