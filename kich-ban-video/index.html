@@ -1,0 +1,770 @@
+ <!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f3e9">
+<meta name="description" content="Thư viện 12 kịch bản video ngắn về skincare, tinh dầu, marketing, AI, game và đời sống sinh viên.">
+<title>Thư viện Kịch bản Video | Khương Tuấn Anh</title>
+
+<link rel="stylesheet" href="/common.css">
+<link rel="stylesheet" href="/assets/portfolio/portfolio-pages.css">
+<link rel="stylesheet" href="/assets/portfolio/article-refinements.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root{
+--bg:#f8f4eb;
+--paper:#fffdf8;
+--paper2:#f3ecdf;
+--ink:#29251f;
+--muted:#81796e;
+--line:#e8dfd1;
+--orange:#c96b36;
+--orange2:#e58a4d;
+--soft:#f8e9dc;
+--green:#71846a;
+--yellow:#f0c66d;
+--shadow:0 8px 28px rgba(79,55,32,.055);
+--serif:Georgia,"Times New Roman",serif;
+}
+html[data-theme=dark]{
+color-scheme:dark;
+--bg:#201e1b;
+--paper:#2b2823;
+--paper2:#363129;
+--ink:#f5eee3;
+--muted:#b7ab9c;
+--line:#494137;
+--orange:#eea16f;
+--orange2:#f1b181;
+--soft:#49352a;
+--green:#a1b58e;
+--yellow:#d8b86e;
+--shadow:0 8px 28px rgba(0,0,0,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;background:var(--bg);color:var(--ink);
+font-family:inherit;transition:background .2s,color .2s;
+}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+button{cursor:pointer}
+.shell{width:min(1080px,calc(100% - 40px));margin:auto}
+
+/* NAV */
+.nav{
+position:sticky;top:0;z-index:50;
+background:color-mix(in srgb,var(--bg) 91%,transparent);
+backdrop-filter:blur(16px);
+border-bottom:1px solid var(--line);
+}
+.nav-inner{height:66px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:850;font-size:15px;letter-spacing:-.5px;white-space:nowrap}
+.brand span{color:var(--orange)}
+.nav-links{display:flex;align-items:center;gap:23px;font-size:12px;color:var(--muted)}
+.nav-links a{white-space:nowrap;transition:.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--orange)}
+.theme-btn{
+width:37px;height:37px;border-radius:50%;border:1px solid var(--line);
+background:var(--paper);color:var(--ink);flex-shrink:0;
+}
+
+/* HERO */
+.hero{padding:75px 0 25px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 260px;align-items:center;gap:30px}
+.eyebrow{
+display:inline-flex;align-items:center;gap:8px;
+padding:8px 12px;border-radius:30px;
+background:var(--soft);color:var(--orange);
+font-size:10px;font-weight:800;letter-spacing:1px;
+}
+.hero h1{
+font:700 clamp(39px,6vw,65px)/1.08 var(--serif);
+letter-spacing:-2px;margin:22px 0 17px;max-width:700px;
+}
+.hero h1 em{color:var(--orange);font-weight:700}
+.hero-desc{font-size:14px;line-height:1.9;color:var(--muted);max-width:620px}
+.hero-note{
+margin-top:23px;padding:13px 16px;border-left:3px solid var(--orange);
+background:var(--paper);border-radius:0 10px 10px 0;
+font-size:11px;line-height:1.8;color:var(--muted);
+}
+.hero-note strong{color:var(--ink)}
+/* CHIBI MASCOT */
+.mascot-wrap{position:relative;display:grid;place-items:center;min-height:240px}
+.mascot-bg{
+position:absolute;width:205px;height:205px;border-radius:50%;
+background:var(--soft);border:1px dashed var(--orange);
+}
+.mascot{position:relative;width:195px;z-index:1;animation:bob 3s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+.mascot-sticker{
+position:absolute;z-index:2;background:var(--paper);
+border:1px solid var(--line);border-radius:12px;padding:9px 12px;
+box-shadow:var(--shadow);font-size:10px;font-weight:800;
+}
+.mascot-sticker.one{top:23px;right:-2px;transform:rotate(7deg);color:var(--orange)}
+.mascot-sticker.two{bottom:22px;left:-5px;transform:rotate(-6deg);color:var(--green)}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:34px 0 58px}
+.stat{
+background:var(--paper);border:1px solid var(--line);
+border-radius:15px;padding:18px 20px;box-shadow:var(--shadow);
+}
+.stat-label{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px}
+.stat-icon{color:var(--orange);font-size:16px}
+.stat strong{display:block;font:700 31px var(--serif);margin:10px 0 3px}
+.stat small{font-size:10px;color:var(--muted)}
+
+/* LIBRARY */
+.library{padding-bottom:80px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}
+.section-kicker{font-size:10px;font-weight:800;letter-spacing:1.5px;color:var(--orange)}
+.section-head h2{font:700 31px var(--serif);margin:8px 0 5px}
+.section-head p{font-size:12px;color:var(--muted);margin:0}
+.result-count{font-size:11px;color:var(--muted);white-space:nowrap}
+.searchbox{position:relative;margin-bottom:15px}
+.searchbox>i{position:absolute;left:17px;top:50%;transform:translateY(-50%);color:var(--orange)}
+.searchbox input{
+width:100%;height:49px;border:1px solid var(--line);border-radius:11px;
+background:var(--paper);color:var(--ink);padding:0 45px;
+outline:none;font-size:12px;
+}
+.searchbox input:focus{border-color:var(--orange);box-shadow:0 0 0 3px var(--soft)}
+.searchbox input::placeholder{color:var(--muted)}
+.clear-search{
+display:none;position:absolute;right:13px;top:50%;transform:translateY(-50%);
+border:0;background:none;color:var(--muted);
+}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:27px}
+.filter{
+border:1px solid var(--line);background:var(--paper);
+border-radius:30px;padding:9px 13px;color:var(--muted);font-size:11px;
+transition:.2s;
+}
+.filter:hover,.filter.active{background:var(--orange);border-color:var(--orange);color:white}
+.filter i{margin-right:5px}
+
+/* FILM CARD */
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.film-card{
+position:relative;overflow:hidden;background:var(--paper);
+border:1px solid var(--line);border-radius:16px;
+box-shadow:var(--shadow);transition:transform .25s,border-color .25s;
+}
+.film-card:hover{transform:translateY(-4px);border-color:var(--orange)}
+.film-top{
+height:13px;background:var(--paper2);
+border-bottom:1px solid var(--line);
+display:flex;align-items:center;justify-content:space-around;
+}
+.film-hole{width:10px;height:6px;background:var(--bg);border-radius:2px}
+.film-content{padding:20px 21px 18px}
+.film-meta{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.badge{
+font-size:9px;letter-spacing:.5px;text-transform:uppercase;
+font-weight:800;color:var(--orange);background:var(--soft);
+border-radius:5px;padding:6px 9px;
+}
+.duration{
+font-size:10px;color:var(--muted);background:var(--paper2);
+border-radius:20px;padding:6px 9px;white-space:nowrap;
+}
+.film-title{
+font:700 21px/1.3 var(--serif);
+margin:15px 0 9px;letter-spacing:-.3px;
+}
+.film-desc{font-size:11px;line-height:1.8;color:var(--muted);min-height:39px}
+.speech{
+position:relative;background:var(--paper2);border-radius:11px;
+padding:13px 14px;margin:17px 0;
+font-size:11px;line-height:1.7;
+}
+.speech:before{
+content:"";position:absolute;top:-6px;left:22px;
+width:12px;height:12px;background:var(--paper2);transform:rotate(45deg);
+}
+.speech-label{display:block;font-size:9px;font-weight:900;color:var(--orange);letter-spacing:1px;margin-bottom:5px}
+.film-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tag-list{display:flex;gap:5px;flex-wrap:wrap}
+.tag{font-size:9px;color:var(--muted);background:var(--bg);padding:5px 7px;border-radius:5px}
+.play-link{
+display:flex;align-items:center;gap:7px;color:var(--orange);
+font-size:10px;font-weight:800;white-space:nowrap;
+}
+.play-circle{
+width:27px;height:27px;border-radius:50%;display:grid;place-items:center;
+background:var(--soft);font-size:9px;
+}
+.film-bottom-edge{
+height:13px;background:var(--paper2);border-top:1px solid var(--line);
+display:flex;align-items:center;justify-content:space-around;
+}
+.empty{
+display:none;text-align:center;padding:55px 15px;
+border:1px dashed var(--line);border-radius:15px;color:var(--muted);
+}
+.empty i{font-size:28px;color:var(--orange);margin-bottom:13px}
+
+/* DETAIL */
+.detail{display:none;padding:35px 0 85px}
+.detail.active{display:block}
+.back{
+display:inline-flex;align-items:center;gap:8px;
+font-size:11px;color:var(--muted);margin-bottom:23px;
+}
+.back:hover{color:var(--orange)}
+.detail-head{
+position:relative;overflow:hidden;background:var(--paper);
+border:1px solid var(--line);border-radius:17px;
+padding:30px;margin-bottom:18px;
+}
+.detail-head:after{
+content:"";position:absolute;width:150px;height:150px;
+border:1px dashed var(--orange);border-radius:50%;
+right:-60px;top:-70px;opacity:.35;
+}
+.detail-head h1{font:700 clamp(28px,4vw,42px)/1.2 var(--serif);margin:17px 0 12px;max-width:750px}
+.detail-head>p{font-size:12px;line-height:1.8;color:var(--muted);max-width:720px}
+.detail-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.detail-meta span{background:var(--paper2);padding:7px 10px;border-radius:6px;font-size:10px;color:var(--muted)}
+.detail-grid{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:17px;align-items:start}
+.panel{
+background:var(--paper);border:1px solid var(--line);
+border-radius:14px;padding:22px;margin-bottom:14px;
+}
+.panel h2{font:700 20px var(--serif);margin:0 0 15px}
+.panel h2 i{font-size:14px;color:var(--orange);margin-right:7px}
+.panel>p{font-size:12px;color:var(--muted);line-height:1.85}
+.hook-box{
+background:var(--soft);border-left:3px solid var(--orange);
+padding:17px;border-radius:0 10px 10px 0;
+font:italic 16px/1.7 var(--serif);
+}
+.hook-box small{display:block;font:800 9px inherit;color:var(--orange);letter-spacing:1px;margin-bottom:8px}
+
+/* TIMELINE */
+.timeline{position:relative;padding-left:25px}
+.timeline:before{
+content:"";position:absolute;left:7px;top:8px;bottom:12px;
+width:2px;background:var(--line);
+}
+.scene{
+position:relative;padding:0 0 23px 13px;
+}
+.scene:last-child{padding-bottom:0}
+.scene:before{
+content:"";position:absolute;left:-22px;top:5px;
+width:10px;height:10px;border-radius:50%;
+background:var(--orange);border:3px solid var(--soft);
+}
+.scene-time{
+display:inline-block;color:var(--orange);font-size:10px;
+font-weight:900;background:var(--soft);padding:5px 8px;border-radius:5px;
+margin-bottom:8px;
+}
+.scene-card{
+background:var(--paper2);border:1px solid var(--line);
+border-radius:10px;padding:13px;
+}
+.scene-card strong{font-size:12px;display:block;margin-bottom:7px}
+.scene-card p{font-size:11px;line-height:1.8;color:var(--muted);margin:5px 0}
+.scene-card p b{color:var(--ink)}
+.props{display:flex;gap:7px;flex-wrap:wrap}
+.prop{font-size:10px;padding:8px 10px;background:var(--paper2);border-radius:7px;color:var(--muted)}
+.caption{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.9;color:var(--muted)}
+.cta{background:var(--soft);border-radius:10px;padding:15px;font-size:12px;line-height:1.8}
+.cta strong{display:block;color:var(--orange);font-size:9px;letter-spacing:1px;margin-bottom:6px}
+
+/* SIDEBAR */
+.side-panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:19px;margin-bottom:13px}
+.side-panel h3{font:700 17px var(--serif);margin:0 0 14px}
+.side-panel h3 i{color:var(--orange);font-size:13px;margin-right:7px}
+.side-panel p{font-size:11px;line-height:1.8;color:var(--muted)}
+.checklist{display:grid;gap:12px}
+.checklist label{display:flex;gap:9px;font-size:11px;color:var(--muted);line-height:1.6;cursor:pointer}
+.checklist input{accent-color:var(--orange);margin-top:3px;flex-shrink:0}
+.checklist input:checked+span{text-decoration:line-through;opacity:.5}
+.status-sticker{
+display:inline-flex;align-items:center;gap:7px;
+background:var(--paper2);border-radius:20px;padding:7px 10px;
+font-size:10px;color:var(--green);font-weight:700;
+}
+.footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:var(--muted);font-size:10px}
+[hidden]{display:none!important}
+
+@media(max-width:760px){
+.hero-grid{grid-template-columns:1fr 175px;gap:10px}
+.mascot{width:155px}.mascot-bg{width:155px;height:155px}
+.mascot-wrap{min-height:190px}
+.nav-links{gap:13px;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.detail-grid{grid-template-columns:1fr}
+.side-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.side-panel{margin:0}
+}
+@media(max-width:540px){
+.shell{width:calc(100% - 28px)}
+.nav-inner{height:58px;gap:10px}
+.brand{display:none}
+.nav-links{font-size:10px;gap:12px}
+.theme-btn{width:33px;height:33px}
+.hero{padding-top:48px}
+.hero-grid{grid-template-columns:1fr}
+.mascot-wrap{min-height:155px;margin-top:10px}
+.mascot{width:135px}.mascot-bg{width:135px;height:135px}
+.mascot-sticker.one{right:20px;top:0}
+.mascot-sticker.two{left:20px;bottom:0}
+.hero h1{font-size:43px;letter-spacing:-1.5px}
+.stats{gap:8px;margin:25px 0 43px}
+.stat{padding:13px}
+.stat strong{font-size:26px}
+.stat-label{font-size:9px}
+.results{grid-template-columns:1fr}
+.film-title{font-size:20px}
+.section-head h2{font-size:26px}
+.detail-head{padding:21px}
+.panel{padding:17px}
+.side-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="nav">
+<div class="shell nav-inner">
+<a href="/" class="brand">KHƯƠNG TUẤN ANH<span>.</span></a>
+<div class="nav-links">
+<a href="/#profile">Hồ sơ</a>
+<a href="/#projects">Dự án</a>
+<a href="/seo/">Bài SEO</a>
+<a href="/social/">Social</a>
+<a class="active" href="/kich-ban-video/">Kịch bản video</a>
+</div>
+<button class="theme-btn" id="themeBtn" aria-label="Đổi giao diện"><i class="fas fa-moon"></i></button>
+</div>
+</nav>
+
+<main>
+<div id="libraryView">
+
+<section class="hero">
+<div class="shell hero-grid">
+<div>
+<div class="eyebrow"><i class="fas fa-clapperboard"></i> VIDEO CONTENT · CREATIVE LAB</div>
+<h1>Mỗi ý tưởng<br>là một <em>thước phim.</em></h1>
+<p class="hero-desc">
+Từ một insight nhỏ đến một câu chuyện ngắn có điểm bắt đầu, diễn biến và kết thúc.
+Thư viện lưu trữ những ý tưởng, lời thoại và storyboard được phát triển cho nhiều nhóm nội dung khác nhau.
+</p>
+<div class="hero-note">
+<strong><i class="fas fa-circle-info"></i> Ghi chú về phạm vi thực hiện</strong><br>
+Đây là 12 kịch bản mẫu ở giai đoạn phát triển nội dung. Chưa có video được quay, dựng hoặc phát hành; chưa có dữ liệu lượt xem và tương tác thực tế.
+</div>
+</div>
+
+<div class="mascot-wrap">
+<div class="mascot-bg"></div>
+<span class="mascot-sticker one">REC ● IDEAS</span>
+<span class="mascot-sticker two">Let's create! ✦</span>
+<svg class="mascot" viewBox="0 0 220 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascot chibi cầm máy quay">
+<ellipse cx="110" cy="215" rx="66" ry="9" fill="#d8b99d" opacity=".35"/>
+<!-- legs -->
+<path d="M79 177L73 204Q70 215 87 215H105L109 177M137 177L145 204Q148 215 132 215H114L110 177" fill="#c96b36" stroke="#4a3529" stroke-width="3"/>
+<!-- body -->
+<path d="M69 116Q55 119 55 151L65 188Q110 208 157 188L166 150Q166 119 148 116Z" fill="#e58a4d" stroke="#4a3529" stroke-width="3"/>
+<path d="M86 122Q110 143 135 122L141 186H79Z" fill="#fff2dd"/>
+<!-- arms -->
+<path d="M62 130Q38 139 48 166L67 172L83 148M156 130Q181 139 170 165L151 173L137 148" fill="#f2c9a4" stroke="#4a3529" stroke-width="3" stroke-linecap="round"/>
+<!-- neck -->
+<path d="M94 111V126Q110 141 126 126V110" fill="#f2c9a4" stroke="#4a3529" stroke-width="2"/>
+<!-- head -->
+<path d="M48 71Q47 18 110 18Q174 18 173 76L164 116Q149 145 110 147Q70 144 55 116Z" fill="#f4cba6" stroke="#4a3529" stroke-width="3"/>
+<!-- hair -->
+<path d="M49 85Q30 45 60 24Q79 3 112 13Q157 3 176 42Q186 62 171 94L161 72Q146 61 140 39Q113 65 70 59L60 95Z" fill="#49352b" stroke="#49352b" stroke-width="3"/>
+<path d="M59 50Q72 14 112 19Q140 17 159 44Q133 30 117 43Q87 60 59 50" fill="#634536"/>
+<!-- ears -->
+<circle cx="49" cy="91" r="12" fill="#f2c9a4" stroke="#4a3529" stroke-width="2"/>
+<circle cx="172" cy="91" r="12" fill="#f2c9a4" stroke="#4a3529" stroke-width="2"/>
+<!-- face -->
+<ellipse cx="86" cy="91" rx="5" ry="7" fill="#49352b"/>
+<ellipse cx="133" cy="91" rx="5" ry="7" fill="#49352b"/>
+<path d="M102 108Q110 115 119 107" fill="none" stroke="#a95e4c" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="73" cy="105" rx="10" ry="5" fill="#e98e83" opacity=".5"/>
+<ellipse cx="146" cy="105" rx="10" ry="5" fill="#e98e83" opacity=".5"/>
+<!-- camera -->
+<rect x="126" y="144" width="69" height="43" rx="8" fill="#3e3932" stroke="#4a3529" stroke-width="3"/>
+<rect x="137" y="135" width="26" height="12" rx="4" fill="#c96b36" stroke="#4a3529" stroke-width="2"/>
+<circle cx="171" cy="165" r="15" fill="#e5d6bd" stroke="#4a3529" stroke-width="3"/>
+<circle cx="171" cy="165" r="9" fill="#687b7c"/>
+<circle cx="171" cy="165" r="4" fill="#25393d"/>
+<circle cx="180" cy="151" r="3" fill="#e5a65f"/>
+<!-- clapper -->
+<path d="M128 136L190 136L195 145L132 145Z" fill="#fff2dd" stroke="#4a3529" stroke-width="2"/>
+<path d="M141 136L148 145M160 136L167 145M179 136L186 145" stroke="#c96b36" stroke-width="4"/>
+<!-- stars -->
+<path d="M28 64L32 73L42 77L32 81L28 91L24 81L14 77L24 73Z" fill="#e5ad52"/>
+<path d="M195 76L198 82L205 85L198 88L195 95L192 88L185 85L192 82Z" fill="#e5ad52"/>
+</svg>
+</div>
+</div>
+</section>
+
+<section class="shell">
+<div class="stats">
+<div class="stat">
+<div class="stat-label">Kịch bản trong thư viện <i class="fas fa-film stat-icon"></i></div>
+<strong id="statTotal">12</strong><small>Kịch bản mẫu</small>
+</div>
+<div class="stat">
+<div class="stat-label">Nhóm nội dung <i class="fas fa-layer-group stat-icon"></i></div>
+<strong id="statCats">05</strong><small>Lĩnh vực chủ đề</small>
+</div>
+<div class="stat">
+<div class="stat-label">Thời lượng dự kiến <i class="fas fa-stopwatch stat-icon"></i></div>
+<strong>30–60s</strong><small>Định dạng video ngắn</small>
+</div>
+</div>
+</section>
+
+<section class="library">
+<div class="shell">
+<div class="section-head">
+<div>
+<div class="section-kicker">THE SCRIPT COLLECTION</div>
+<h2>Chọn một câu chuyện.</h2>
+<p>12 ý tưởng · 5 nhóm nội dung · Mỗi kịch bản một góc tiếp cận.</p>
+</div>
+<span class="result-count" id="resultCount">12 kịch bản</span>
+</div>
+
+<div class="searchbox">
+<i class="fas fa-search"></i>
+<input id="searchInput" type="search" placeholder="Tìm kịch bản, chủ đề, hook, insight..." autocomplete="off">
+<button class="clear-search" id="clearSearch"><i class="fas fa-times"></i></button>
+</div>
+<div class="filters" id="filters"></div>
+<div class="results" id="results"></div>
+<div class="empty" id="empty">
+<i class="fas fa-clapperboard"></i>
+<h3>Chưa tìm thấy kịch bản phù hợp</h3>
+<p>Thử một từ khóa khác hoặc chọn lại nhóm nội dung nhé.</p>
+</div>
+</div>
+</section>
+</div>
+
+<section class="detail" id="detailView">
+<div class="shell">
+<a href="/kich-ban-video/" class="back" id="backBtn"><i class="fas fa-arrow-left"></i> Trở về thư viện</a>
+<div id="detailContent"></div>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="shell">PORTFOLIO · KHƯƠNG TUẤN ANH<br><br>Content Creation · Video Script Library · 2026</div>
+</footer>
+
+<script src="/script.js"></script>
+<script src="/kich-ban-video/scripts-data.js"></script>
+
+<script>
+(()=>{
+"use strict";
+
+const DATA=Array.isArray(S)?S:[];
+const $=id=>document.getElementById(id);
+
+const FALLBACK={
+skincare:{name:"Skincare",icon:"fa-droplet"},
+"tinh-dau":{name:"Tinh dầu",icon:"fa-spa"},
+marketing:{name:"Marketing",icon:"fa-bullhorn"},
+"ai-game":{name:"AI & Game",icon:"fa-robot"},
+"sinh-vien":{name:"Sinh viên",icon:"fa-graduation-cap"}
+};
+
+function norm(v){
+return String(v??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase().trim();
+}
+function esc(v){
+return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function unpack(x){
+return{
+id:x[0],cat:x[1],title:x[2],desc:x[3],duration:x[4],
+audience:x[5],goal:x[6],hook:x[7],
+scenes:Array.isArray(x[8])?x[8]:[],
+caption:x[9],tags:Array.isArray(x[10])?x[10]:[],
+props:Array.isArray(x[11])?x[11]:[],cta:x[12]
+};
+}
+function category(key){
+const c=FALLBACK[key]||{name:key||"Khác",icon:"fa-folder"};
+if(CAT&&CAT[key]){
+const data=CAT[key];
+if(typeof data==="string")c.name=data;
+else if(typeof data==="object"){
+c.name=data.name||data.label||data.title||c.name;
+c.icon=data.icon||c.icon;
+}
+}
+return c;
+}
+
+let active="all",query="";
+
+function visible(){
+return DATA.map(unpack).filter(x=>{
+const ok=active==="all"||x.cat===active;
+const content=norm([
+x.id,x.title,x.desc,x.cat,x.audience,x.goal,x.hook,
+x.caption,x.tags.join(" "),x.props.join(" "),x.cta
+].join(" "));
+return ok&&content.includes(norm(query));
+});
+}
+
+function renderFilters(){
+const keys=["all",...Object.keys(FALLBACK)];
+$("filters").innerHTML=keys.map(k=>{
+const c=k==="all"?{name:"Tất cả",icon:"fa-layer-group"}:category(k);
+const n=k==="all"?DATA.length:DATA.filter(x=>x[1]===k).length;
+return `<button class="filter ${active===k?"active":""}" data-cat="${esc(k)}">
+<i class="fas ${c.icon}"></i>${esc(c.name)} <span>${n}</span>
+</button>`;
+}).join("");
+$("filters").querySelectorAll("button").forEach(b=>{
+b.addEventListener("click",()=>{
+active=b.dataset.cat;
+renderFilters();renderResults();
+});
+});
+}
+
+function filmHoles(){
+return Array.from({length:13},()=>'<i class="film-hole"></i>').join("");
+}
+
+function renderResults(){
+const list=visible();
+$("resultCount").textContent=`Hiển thị ${list.length}/${DATA.length} kịch bản`;
+$("empty").style.display=list.length?"none":"block";
+
+$("results").innerHTML=list.map(x=>{
+const c=category(x.cat);
+return `<article class="film-card">
+<div class="film-top">${filmHoles()}</div>
+<div class="film-content">
+<div class="film-meta">
+<span class="badge"><i class="fas ${c.icon}"></i> ${esc(c.name)}</span>
+<span class="duration"><i class="far fa-clock"></i> ${esc(x.duration)}</span>
+</div>
+<h3 class="film-title">${esc(x.title)}</h3>
+<div class="film-desc">${esc(x.desc)}</div>
+<div class="speech">
+<span class="speech-label"><i class="fas fa-comment-dots"></i> OPENING HOOK</span>
+${esc(x.hook)}
+</div>
+<div class="film-bottom">
+<div class="tag-list">${x.tags.slice(0,3).map(t=>`<span class="tag">#${esc(t)}</span>`).join("")}</div>
+<a class="play-link" href="#script-${encodeURIComponent(x.id)}" data-id="${esc(x.id)}">
+<span class="play-circle"><i class="fas fa-play"></i></span> Xem kịch bản
+</a>
+</div>
+</div>
+<div class="film-bottom-edge">${filmHoles()}</div>
+</article>`;
+}).join("");
+
+$("results").querySelectorAll("[data-id]").forEach(a=>{
+a.addEventListener("click",e=>{
+e.preventDefault();openDetail(a.dataset.id);
+});
+});
+}
+
+const checklist=[
+"Đọc lại brief và xác định mục tiêu video.",
+"Chuẩn bị đầy đủ đạo cụ theo kịch bản.",
+"Kiểm tra ánh sáng, góc máy và bối cảnh.",
+"Kiểm tra micro và chất lượng âm thanh.",
+"Quay đủ từng cảnh theo storyboard.",
+"Thu voice-over và kiểm tra lời thoại.",
+"Thêm phụ đề, nhạc nền và hiệu ứng phù hợp.",
+"Kiểm tra CTA và xuất bản bản hoàn thiện."
+];
+
+function renderDetail(id){
+const raw=DATA.find(x=>String(x[0])===String(id));
+if(!raw){
+$("detailContent").innerHTML=`<div class="detail-head"><h1>Không tìm thấy kịch bản</h1><p>Kịch bản không tồn tại hoặc đã được thay đổi.</p></div>`;
+return;
+}
+const x=unpack(raw),c=category(x.cat);
+
+const scenes=x.scenes.length?x.scenes.map((s,i)=>`
+<div class="scene">
+<span class="scene-time"><i class="far fa-clock"></i> ${esc(s[0])}</span>
+<div class="scene-card">
+<strong><i class="fas fa-camera" style="color:var(--orange)"></i> Cảnh ${i+1}: ${esc(s[1])}</strong>
+<p><b>VOICE / LỜI THOẠI</b><br>${esc(s[2])}</p>
+<p><b>TEXT HIỂN THỊ</b><br>${esc(s[3])}</p>
+</div>
+</div>`).join(""):'<p>Chưa có storyboard.</p>';
+
+$("detailContent").innerHTML=`
+<header class="detail-head">
+<span class="badge"><i class="fas ${c.icon}"></i> ${esc(c.name)}</span>
+<h1>${esc(x.title)}</h1>
+<p>${esc(x.desc)}</p>
+<div class="detail-meta">
+<span><i class="far fa-clock"></i> ${esc(x.duration)}</span>
+<span><i class="fas fa-users"></i> ${esc(x.audience)}</span>
+<span><i class="fas fa-clapperboard"></i> Kịch bản mẫu</span>
+<span><i class="fas fa-video"></i> Chưa quay dựng</span>
+</div>
+</header>
+
+<div class="detail-grid">
+<div>
+<section class="panel">
+<h2><i class="fas fa-bullseye"></i> Mục tiêu nội dung</h2>
+<p>${esc(x.goal)}</p>
+</section>
+
+<section class="panel">
+<h2><i class="fas fa-comment-dots"></i> Hook mở đầu</h2>
+<div class="hook-box"><small>THE OPENING LINE</small>${esc(x.hook)}</div>
+</section>
+
+<section class="panel">
+<h2><i class="fas fa-film"></i> Storyboard & timeline</h2>
+<p>Diễn tiến các cảnh quay theo trình tự thời gian dự kiến.</p>
+<div class="timeline">${scenes}</div>
+</section>
+
+<section class="panel">
+<h2><i class="fas fa-box-open"></i> Đạo cụ cần chuẩn bị</h2>
+<div class="props">${x.props.length?x.props.map(p=>`<span class="prop"><i class="fas fa-cube"></i> ${esc(p)}</span>`).join(""):'<span class="prop">Chưa cập nhật</span>'}</div>
+</section>
+
+<section class="panel">
+<h2><i class="fas fa-bullhorn"></i> Kêu gọi hành động</h2>
+<div class="cta"><strong>CALL TO ACTION</strong>${esc(x.cta)}</div>
+</section>
+
+<section class="panel">
+<h2><i class="fas fa-pen-nib"></i> Caption đề xuất</h2>
+<div class="caption">${esc(x.caption)}</div>
+</section>
+</div>
+
+<aside>
+<div class="side-grid">
+<section class="side-panel">
+<h3><i class="fas fa-clipboard-check"></i> Checklist sản xuất</h3>
+<div class="checklist">${checklist.map((t,i)=>`
+<label><input type="checkbox"><span>${esc(t)}</span></label>
+`).join("")}</div>
+</section>
+
+<section class="side-panel">
+<h3><i class="fas fa-tags"></i> Chủ đề liên quan</h3>
+<div class="props">${x.tags.map(t=>`<span class="prop">#${esc(t)}</span>`).join("")}</div>
+</section>
+
+<section class="side-panel">
+<h3><i class="fas fa-circle-info"></i> Trạng thái thực hiện</h3>
+<div class="status-sticker"><i class="fas fa-pencil-alt"></i> Giai đoạn kịch bản</div>
+<p>Đây là nội dung mẫu được phát triển ở giai đoạn ý tưởng và viết kịch bản. Chưa quay, dựng hoặc phát hành video. Không có dữ liệu lượt xem và tương tác thực tế.</p>
+</section>
+
+<section class="side-panel">
+<h3><i class="fas fa-lightbulb"></i> Góc triển khai</h3>
+<p>Đối tượng: ${esc(x.audience)}</p>
+<p>Thời lượng dự kiến: ${esc(x.duration)}</p>
+</section>
+</div>
+</aside>
+</div>`;
+}
+
+function openDetail(id){
+renderDetail(id);
+$("libraryView").hidden=true;
+$("detailView").classList.add("active");
+history.pushState({detail:true,id},"","#script-"+encodeURIComponent(id));
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function handleHash(){
+const m=location.hash.match(/^#script-(.+)$/);
+if(m){
+$("libraryView").hidden=true;
+$("detailView").classList.add("active");
+renderDetail(decodeURIComponent(m[1]));
+}else{
+$("detailView").classList.remove("active");
+$("libraryView").hidden=false;
+}
+}
+
+function setupSearch(){
+$("searchInput").addEventListener("input",e=>{
+query=e.target.value;
+$("clearSearch").style.display=query?"block":"none";
+renderResults();
+});
+$("clearSearch").addEventListener("click",()=>{
+$("searchInput").value="";
+query="";
+$("clearSearch").style.display="none";
+renderResults();
+$("searchInput").focus();
+});
+}
+
+function setupTheme(){
+const btn=$("themeBtn");
+function update(){
+const dark=document.documentElement.getAttribute("data-theme")==="dark";
+btn.innerHTML=dark?'<i class="fas fa-sun"></i>':'<i class="fas fa-moon"></i>';
+}
+update();
+btn.addEventListener("click",()=>{
+const html=document.documentElement;
+html.setAttribute("data-theme",html.getAttribute("data-theme")==="dark"?"light":"dark");
+update();
+});
+new MutationObserver(update).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+}
+
+function init(){
+$("statTotal").textContent=DATA.length;
+$("statCats").textContent=Object.keys(FALLBACK).filter(k=>DATA.some(x=>x[1]===k)).length.toString().padStart(2,"0");
+renderFilters();
+renderResults();
+setupSearch();
+setupTheme();
+window.addEventListener("hashchange",handleHash);
+window.addEventListener("popstate",handleHash);
+$("backBtn").addEventListener("click",e=>{
+if(location.hash.startsWith("#script-")){
+e.preventDefault();
+history.back();
+}
+});
+handleHash();
+}
+
+init();
+})();
+</script>
+</body>
+</html>
