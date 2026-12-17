@@ -1,5 +1,5 @@
 (function(){
-function esc(s){return String(s).replace(/&/g,'&').replace(/</g,'<')}
+function esc(s){return String(s)}
 function breakLists(){
  document.querySelectorAll('.article-brief .brief-item').forEach(function(it){var lab=it.querySelector('span'),v=it.querySelector('strong');if(!lab||!v)return;if(/LSI|Từ khóa phụ/.test(lab.textContent)&&v.textContent.indexOf(',')>-1){v.innerHTML=v.textContent.split(',').map(function(x){return esc(x.trim())}).join('<br>')}});
  document.querySelectorAll('.blueprint-card').forEach(function(c){var lab=c.querySelector('.card-label'),v=c.querySelector('.card-value');if(!lab||!v)return;if(/Secondary|LSI/.test(lab.textContent)){var t=v.textContent.trim();if(t.indexOf('·')>-1)v.innerHTML=t.split('·').map(function(x){return esc(x.trim())}).join('<br>');else if(t.indexOf(',')>-1)v.innerHTML=t.split(',').map(function(x){return esc(x.trim())}).join('<br>')}});
@@ -37,6 +37,7 @@ function run(){
   if(slug==='len-ke-hoach-mini-game-dau-tien'){
    var items=document.querySelectorAll('.article-brief .brief-item');
    if(items[1])items[1].innerHTML='<span>Từ khóa phụ / LSI</span><strong>'+data[2].map(esc).join('<br>')+'</strong>';
+   if(items[2])items[2].innerHTML='<span>Người đọc</span><strong>Người mới tự học làm game 2D</strong>';
    if(items[3])items[3].innerHTML='<span>Search Intent</span><strong>Informational / How-to<br>Thu nhỏ ý tưởng và sắp xếp việc làm</strong>';
    var bh=document.getElementById('blueprint-heading');if(bh)bh.textContent='Bản thiết kế On-Page Blueprint · Hồ sơ SEO';
   }
