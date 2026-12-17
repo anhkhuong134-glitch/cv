@@ -26,7 +26,7 @@ function fixHome(){
  var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),nodes=[];
  while(walker.nextNode())nodes.push(walker.currentNode);
  nodes.forEach(function(n){if(n.nodeValue.indexOf('6 hồ sơ')>-1)n.nodeValue=n.nodeValue.replace(/6 hồ sơ/g,'7 hồ sơ')});
- document.querySelectorAll('*').forEach(function(el){if(el.children.length===0&&el.textContent.trim()==='Đồ án & Tuyển tập'){var p=el.parentElement;if(p){var prev=p.previousElementSibling;if(prev&&prev.textContent.trim()==='6')prev.textContent='7';var first=p.querySelector('*');}}});
+ document.querySelectorAll('*').forEach(function(el){if(el.children.length===0&&el.textContent.trim()==='Đồ án & Tuyển tập'){var prev=el.previousElementSibling;if(prev&&prev.textContent.trim()==='6')prev.textContent='7'}});
 }
 function run(){
  breakLists();
