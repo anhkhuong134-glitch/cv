@@ -1,7 +1,7 @@
 (function(){
 function esc(s){return String(s)}
 function breakLists(){
- document.querySelectorAll('.article-brief .brief-item').forEach(function(it){var lab=it.querySelector('span'),v=it.querySelector('strong');if(!lab||!v)return;if(/LSI|Từ khóa phụ/.test(lab.textContent)&&v.textContent.indexOf(',')>-1){v.innerHTML=v.textContent.split(',').map(function(x){return esc(x.trim())}).join('<br>')}});
+ document.querySelectorAll('.brief-item').forEach(function(it){var lab=it.querySelector('span'),v=it.querySelector('strong');if(!lab||!v)return;if(/LSI|Từ khóa phụ|Secondary/.test(lab.textContent)){var t=v.textContent.trim();if(t.indexOf('·')>-1)v.innerHTML=t.split('·').map(function(x){return esc(x.trim())}).join('<br>');else if(t.indexOf(',')>-1)v.innerHTML=t.split(',').map(function(x){return esc(x.trim())}).join('<br>')}});
  document.querySelectorAll('.blueprint-card').forEach(function(c){var lab=c.querySelector('.card-label'),v=c.querySelector('.card-value');if(!lab||!v)return;if(/Secondary|LSI/.test(lab.textContent)){var t=v.textContent.trim();if(t.indexOf('·')>-1)v.innerHTML=t.split('·').map(function(x){return esc(x.trim())}).join('<br>');else if(t.indexOf(',')>-1)v.innerHTML=t.split(',').map(function(x){return esc(x.trim())}).join('<br>')}});
 }
 function style(){
