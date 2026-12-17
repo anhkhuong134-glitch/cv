@@ -10,9 +10,10 @@ function shouldShow(){
  if(!q)return true;
  return ['poster','banner','thiết kế','thiet ke','social','canva','gdn','key visual'].some(function(k){return k.indexOf(q)>-1||q.indexOf(k)>-1});
 }
-function counts(shown){
+function counts(){
  var total=document.getElementById('totalProjectsCount');if(total)total.textContent='8';
  document.querySelectorAll('.filter-pill').forEach(function(p){var c=p.querySelector('.pill-count');if(!c)return;if(p.dataset.category==='all')c.textContent='8';if(p.dataset.category==='design')c.textContent='2'});
+ var desc=document.getElementById('catInfoDesc');if(desc&&desc.textContent.indexOf('Bảy hồ sơ')>-1)desc.textContent=desc.textContent.replace('Bảy hồ sơ','Tám hồ sơ');
  var pill=document.getElementById('catCountPill');
  var grid=document.getElementById('projectsGrid');
  if(pill&&grid){var n=grid.querySelectorAll('.project-card').length;var q=((document.getElementById('searchInput')||{}).value||'').trim();pill.textContent=q?(n+' kết quả tìm kiếm'):(n+' hồ sơ')}
@@ -38,7 +39,7 @@ function apply(){
    var after=cards2.filter(function(c){return c.textContent.indexOf('kịch bản video')>-1})[0];
    if(after&&after.nextSibling)grid.insertBefore(card,after.nextSibling);else grid.appendChild(card);
   }
-  counts(!!document.getElementById('design-case-card'));
+  counts();
  }finally{busy=false}
 }
 function init(){
