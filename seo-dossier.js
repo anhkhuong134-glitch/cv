@@ -16,16 +16,22 @@ function processHTML(){
  return h;
 }
 function keywordTable(slug,data){
- var intent=data[0],rows=[[data[1],'Từ khóa chính','Ưu tiên 1']].concat(data[2].map(function(k,i){return [k,i<3?'Từ khóa phụ':'LSI / Long-tail','Ưu tiên '+(i+2)]}));
- var h='<h3>Bảng từ khóa của bài này</h3><p>Volume, KD và CPC phải tra bằng Google Keyword Planner, Ahrefs hoặc Semrush theo thị trường Việt Nam và ghi kèm ngày tra. Bài mẫu này chưa có số liệu đã xác thực nên không ghi số ước đoán vào bảng.</p><div class="wrap"><table><thead><tr><th>Từ khóa</th><th>Loại</th><th>Volume/tháng</th><th>KD</th><th>CPC</th><th>Intent</th><th>Ưu tiên</th><th>URL đích</th></tr></thead><tbody>';
- rows.forEach(function(r){h+='<tr><td><strong>'+esc(r[0])+'</strong></td><td>'+r[1]+'</td><td>Chưa tra cứu</td><td>Chưa tra cứu</td><td>Chưa tra cứu</td><td>'+esc(intent)+'</td><td>'+r[2]+'</td><td>/seo/'+slug+'/</td></tr>'});
- h+='</tbody></table></div><h3>Cách lập bảng từ khóa này</h3><ol><li>Lấy từ khóa hạt giống từ chủ đề bài viết.</li><li>Mở rộng bằng Google Suggest, People Also Ask, tìm kiếm liên quan và công cụ nghiên cứu từ khóa.</li><li>Tra volume/tháng, KD, CPC và xu hướng theo mùa.</li><li>Lọc trùng và lọc từ khóa sai intent.</li><li>Gom cụm cùng intent, map vào một URL đích duy nhất.</li><li>Xếp ưu tiên và đưa vào brief, outline, title, heading và internal link.</li><li>Sau khi đăng, đối chiếu query thật trong Google Search Console rồi cập nhật lại bảng.</li></ol>';
+ var intent=data[0],vol=window.SEO_VOL||{},rows=[[data[1],'Từ khóa chính','Ưu tiên 1']].concat(data[2].map(function(k,i){return [k,i<3?'Từ khóa phụ':'LSI / Long-tail','Ưu tiên '+(i+2)]}));
+ var h='<h3>Bảng từ khóa của bài này</h3><p>Volume, cạnh tranh và giá thầu tra bằng Google Keyword Planner, thị trường Việt Nam, ngày 17/12/2026, khoảng 12 tháng trước. Google chỉ trả khoảng volume cho tài khoản này; dấu — nghĩa là Google không có dữ liệu cho từ khóa đó.</p><div class="wrap"><table><thead><tr><th>Từ khóa</th><th>Loại</th><th>Volume/tháng</th><th>Cạnh tranh</th><th>Giá thầu đầu trang</th><th>Intent</th><th>Ưu tiên</th><th>URL đích</th></tr></thead><tbody>';
+ rows.forEach(function(r){var v=vol[r[0].toLowerCase()]||['—','—','—'];h+='<tr><td><strong>'+esc(r[0])+'</strong></td><td>'+r[1]+'</td><td>'+esc(v[0])+'</td><td>'+esc(v[1])+'</td><td>'+esc(v[2])+'</td><td>'+esc(intent)+'</td><td>'+r[2]+'</td><td>/seo/'+slug+'/</td></tr>'});
+ h+='</tbody></table></div><h3>Cách lập bảng từ khóa này</h3><ol><li>Lấy từ khóa hạt giống từ chủ đề bài viết.</li><li>Mở rộng bằng Google Suggest, People Also Ask, tìm kiếm liên quan và công cụ nghiên cứu từ khóa.</li><li>Tra volume/tháng, độ cạnh tranh, giá thầu và xu hướng theo mùa bằng Google Keyword Planner.</li><li>Lọc trùng và lọc từ khóa sai intent.</li><li>Gom cụm cùng intent, map vào một URL đích duy nhất.</li><li>Xếp ưu tiên và đưa vào brief, outline, title, heading và internal link.</li><li>Sau khi đăng, đối chiếu query thật trong Google Search Console rồi cập nhật lại bảng.</li></ol>';
  return h;
+}
+function fixHome(){
+ var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),nodes=[];
+ while(walker.nextNode())nodes.push(walker.currentNode);
+ nodes.forEach(function(n){if(n.nodeValue.indexOf('6 hồ sơ')>-1)n.nodeValue=n.nodeValue.replace(/6 hồ sơ/g,'7 hồ sơ')});
+ document.querySelectorAll('*').forEach(function(el){if(el.children.length===0&&el.textContent.trim()==='Đồ án & Tuyển tập'){var p=el.parentElement;if(p){var prev=p.previousElementSibling;if(prev&&prev.textContent.trim()==='6')prev.textContent='7';var first=p.querySelector('*');}}});
 }
 function run(){
  breakLists();
  var path=location.pathname;
- if(path==='/'){document.body.innerHTML=document.body.innerHTML.replace(/6 hồ sơ/g,'7 hồ sơ').replace(/Xem 6 hồ sơ/g,'Xem 7 hồ sơ');return}
+ if(path==='/'){fixHome();return}
  var m=path.match(/^\/seo\/([^/]+)\/?$/),isLib=(path==='/seo/'||path==='/seo');
  if(!m&&!isLib)return;
  if(document.getElementById('seo-process-dossier'))return;
