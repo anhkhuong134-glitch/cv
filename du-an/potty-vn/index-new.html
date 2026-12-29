@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Potty.vn · Website thương mại điện tử demo WordPress/WooCommerce | Khương Tuấn Anh</title>
+<meta name="description" content="Case Potty.vn: cấu trúc lại website tinh dầu demo thành luồng thương mại điện tử WordPress/WooCommerce gồm danh mục, lọc sản phẩm, giỏ hàng, coupon và thanh toán VietQR. Sản phẩm, giá và ảnh là dữ liệu demo cho mục đích học tập.">
+<link rel="canonical" href="https://cv-two-pi-94.vercel.app/du-an/potty-vn/">
+<link rel="stylesheet" href="/assets/portfolio/editorial-system.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#183421;--green:#244b2f;--emerald:#0f766e;--ivory:#fbf8f1;--sage:#edf2e9}
+.badge{display:inline-flex;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700;border:1px solid var(--border,#d8dee4);background:var(--bg-card,#fff);color:var(--text-main,#17202a)}
+.badge-demo{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
+.tech-grid{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.tech{padding:7px 13px;border:1px solid var(--border,#d8dee4);border-radius:999px;background:var(--bg-card,#fff);font-size:13.5px;font-weight:600}
+.browser{border:1px solid var(--border,#d8dee4);border-radius:14px;overflow:hidden;background:#0f172a;box-shadow:0 16px 40px rgba(0,0,0,.14);margin:30px 0}
+.browser-bar{display:flex;gap:8px;align-items:center;padding:10px 14px;background:#1e293b;color:#cbd5e1;font-size:13px}
+.dot{width:10px;height:10px;border-radius:50%}.browser img{width:100%;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0}
+.card{background:var(--bg-card,#fff);border:1px solid var(--border,#d8dee4);border-radius:14px;padding:20px}
+.card h3{margin:0 0 8px}.card p{margin:0;color:var(--text-muted,#5b6770);line-height:1.65}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:18px 20px;line-height:1.65}
+section{margin:42px 0}section p,section li{line-height:1.75;color:var(--text-muted,#5b6770)}
+.btn{display:inline-flex;gap:8px;align-items:center;background:var(--forest);color:#fff;text-decoration:none;padding:11px 20px;border-radius:999px;font-weight:700}
+.btn-light{background:transparent;color:var(--text-main,#17202a);border:1px solid var(--border,#d8dee4)}
+</style>
+</head>
+<body>
+<header class="site-header" style="background:var(--bg-card,#fff);border-bottom:1px solid var(--border,#d8dee4)">
+<div class="container header-inner" style="display:flex;justify-content:space-between;align-items:center;padding:1rem 1.5rem">
+<a href="/index.html" style="text-decoration:none;font-weight:800;color:var(--text-main,#17202a)">Khương Tuấn Anh</a>
+<nav style="display:flex;gap:1.25rem;flex-wrap:wrap">
+<a href="/index.html" style="text-decoration:none;color:var(--text-muted,#5b6770)">Profile</a>
+<a href="/du-an/" style="text-decoration:none;font-weight:700;color:var(--accent,#0f766e)">Dự án</a>
+<a href="/content/" style="text-decoration:none;color:var(--text-muted,#5b6770)">Content Lab</a>
+<a href="/seo/" style="text-decoration:none;color:var(--text-muted,#5b6770)">Bài SEO mẫu</a>
+</nav></div></header>
+<main class="container" style="padding-top:36px;padding-bottom:80px">
+<nav style="margin-bottom:24px;font-size:14px;color:var(--text-muted,#5b6770)"><a href="/" style="color:inherit;text-decoration:none">Trang chủ</a> / <a href="/du-an/" style="color:inherit;text-decoration:none">Dự án</a> / <strong style="color:var(--text-main,#17202a)">Potty.vn</strong></nav>
+<div style="max-width:900px">
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px">
+<span class="badge badge-demo">Demo học tập · Không phải cửa hàng đang bán thật</span>
+<span class="badge">WordPress / WooCommerce</span>
+<span class="badge">Live demo: potty.vn</span>
+</div>
+<h1 style="font-size:clamp(28px,4vw,42px);line-height:1.25;margin:0 0 16px">Cấu trúc lại Potty.vn thành website thương mại điện tử demo</h1>
+<p style="font-size:18px;line-height:1.65;color:var(--text-muted,#5b6770)">Potty là website tinh dầu demo tôi quản trị và cấu trúc lại theo luồng thương mại điện tử: danh mục, bộ lọc, trang chi tiết, giỏ hàng, coupon, đăng nhập và thanh toán VietQR. Mục tiêu là luyện cách tổ chức một cửa hàng WordPress/WooCommerce hoàn chỉnh, không trình bày đây là doanh thu hay hoạt động bán hàng thật.</p>
+<div class="tech-grid"><span class="tech">WordPress</span><span class="tech">WooCommerce</span><span class="tech">Custom CSS</span><span class="tech">VietQR</span><span class="tech">SEO cấu trúc trang</span><span class="tech">Responsive</span></div>
+<p style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="https://potty.vn" target="_blank" rel="noopener noreferrer">Mở bản demo potty.vn <i class="fas fa-arrow-right"></i></a><a class="btn btn-light" href="/du-an/">Quay lại danh sách dự án</a></p>
+</div>
+<div class="browser"><div class="browser-bar"><span class="dot" style="background:#ef4444"></span><span class="dot" style="background:#f59e0b"></span><span class="dot" style="background:#10b981"></span><span>https://potty.vn</span></div><img src="/image/potty-vn-showcase.png" alt="Ảnh chụp giao diện website demo Potty.vn"></div>
+<div class="note"><strong>Phạm vi cần đọc đúng:</strong> 18 sản phẩm trên Potty là dữ liệu demo; tên, giá và hình ảnh minh họa được dựng cho bài học, không phải tồn kho thật. Các chính sách giao hàng, đổi trả và khuyến mãi trên web là nội dung minh họa cho luồng mua hàng. Case này không ghi doanh thu, tỷ lệ chuyển đổi hay hiệu quả quảng cáo.</div>
+<section><h2>Bài toán</h2><p>Website ban đầu thiên về giới thiệu sản phẩm. Yêu cầu đặt ra là biến nó thành một website thương mại điện tử có cấu trúc rõ: người xem tìm được nhóm sản phẩm, lọc theo nhu cầu, mở trang chi tiết, thêm vào giỏ và đi tới bước thanh toán. Tôi tham khảo cách tổ chức danh mục và trang sản phẩm của các website bán lẻ lớn ở mức cấu trúc thông tin, không sao chép thương hiệu hay nội dung của họ.</p></section>
+<section><h2>Phần tôi đã làm</h2><div class="grid">
+<div class="card"><h3>Cấu trúc cửa hàng</h3><p>Chia nhóm tinh dầu, máy khuếch tán và combo; chuẩn hóa trang danh mục, bộ lọc và trang chi tiết sản phẩm trong WooCommerce.</p></div>
+<div class="card"><h3>Luồng mua hàng</h3><p>Cấu hình giỏ hàng, coupon, đăng nhập và phương thức chuyển khoản VietQR để kiểm tra trọn luồng từ chọn sản phẩm tới đặt hàng demo.</p></div>
+<div class="card"><h3>Giao diện</h3><p>Chỉnh header, banner, footer và khoảng cách hiển thị bằng cấu hình theme cùng CSS tùy biến; kiểm tra lại trên màn hình điện thoại sau mỗi lần sửa.</p></div>
+<div class="card"><h3>SEO kỹ thuật cơ bản</h3><p>Rà soát tiêu đề, mô tả, cấu trúc heading, liên kết nội bộ và dữ liệu sản phẩm để trang demo có nền tảng lập chỉ mục rõ ràng.</p></div>
+</div></section>
+<section><h2>Cách kiểm tra</h2><ul><li>Mở lại trang sau khi sửa để kiểm tra header, banner, footer và breadcrumb không trùng hoặc lệch.</li><li>Đi thử luồng danh mục → sản phẩm → giỏ hàng → thanh toán trên desktop và điện thoại.</li><li>Kiểm tra chữ trên banner có đọc được, nút bấm không tràn và biểu tượng hiển thị đúng mẫu đã chọn.</li><li>Đối chiếu thông tin trên trang với phạm vi demo, tránh ghi tồn kho, đánh giá hoặc cam kết bán hàng chưa có thật.</li></ul></section>
+<section><h2>Kỹ năng rút ra</h2><p>Case này giúp tôi luyện quản trị WordPress/WooCommerce, tổ chức dữ liệu sản phẩm, chỉnh giao diện bằng CSS, kiểm tra luồng thanh toán và viết nội dung trang sản phẩm theo cấu trúc thương mại điện tử. Phần còn thiếu nếu triển khai thật là nguồn hàng, tồn kho, chính sách vận hành, chăm sóc khách hàng và số liệu bán hàng để tối ưu chuyển đổi.</p></section>
+<section><h2>Vai trò và trạng thái</h2><p><strong>Vai trò:</strong> quản trị website, cấu trúc lại cửa hàng demo, chỉnh giao diện và kiểm tra luồng mua hàng.<br><strong>Trạng thái:</strong> bản demo đang mở tại potty.vn để xem giao diện và luồng chức năng.<br><strong>Không bao gồm:</strong> doanh thu, đơn hàng thật, quảng cáo đã chạy hoặc kết quả SEO đã đo.</p></section>
+</main>
+<footer style="border-top:1px solid var(--border,#d8dee4);padding:28px 0;color:var(--text-muted,#5b6770)"><div class="container">Khương Tuấn Anh · Portfolio Content, SEO và WordPress<br>anhkhuong134@gmail.com · 0384 201 443</div></footer>
+</body>
+</html>
